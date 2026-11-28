@@ -737,7 +737,7 @@ document.querySelectorAll('#filtro button').forEach(b=>{
 
 /* ---------- carrosséis ---------- */
 // fora: Lucerna (Suíça); posts do Airbnb (os embeds abrem em branco; o de 690 curtidas é a foto dos anfitriões)
-const FORA = ['DgA_LyTGjGT','DgQz2Y1HSNY','DgI-nLpHZng'];
+const FORA = ['DgA_LyTGjGT','DgQz2Y1HSNY','DgI-nLpHZng','DfXrk6Zm2pS'];
 const refs = DATA.carrosseis.posts.slice(0,6)
   .concat(DATA.grandes.posts.filter(p=>!FORA.includes(p.id) && p.perfil!=='airbnb' && !p.perfil.startsWith('janelasabertas')).slice(0,2));
 $('#refs').innerHTML = refs.map((p,i)=>`<div class="ref surge" style="--i:${i%4}"><div class="txt">
