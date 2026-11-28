@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosque Shalom · Plano de Instagram</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,401,500,501,600&f[]=erode@400,401,500,501,600&f[]=sentient@300,301,400,401,500&f[]=satoshi@400,500,700&f[]=general-sans@400,500,600&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#ECEADF;--papel2:#F5F3EB;--vidro:rgba(236,234,223,.82);--tinta:#1F1D15;--mudo:#6F6F58;--linha:#D4D0BF;
+  --verde:#587038;--marrom:#725442;--pedra:#A3A08B;--bolha:#DCF3C8;--bolha-t:#1F1D15;
+  --serif:'Gambetta',Georgia,serif;--sans:'Satoshi',system-ui,sans-serif;
+  --serif-peso:500;--ease:cubic-bezier(.2,.7,.1,1);color-scheme:light;
+}
+html.escuro{--papel:#151410;--papel2:#1E1D18;--vidro:rgba(21,20,16,.82);--tinta:#ECE8DA;--mudo:#A29E8A;--linha:#34322A;
+  --verde:#9DB57A;--marrom:#C9A68C;--pedra:#6E6B5C;--bolha:#2D4524;--bolha-t:#ECE8DA;color-scheme:dark}
+body.par-b{--serif:'Erode',Georgia,serif;--sans:'General Sans',system-ui,sans-serif;--serif-peso:500}
+body.par-c{--serif:'Sentient',Georgia,serif;--sans:'Switzer',system-ui,sans-serif;--serif-peso:400}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:filter .35s var(--ease),opacity .35s var(--ease),background .5s,color .5s}
+body.trocando{filter:blur(6px);opacity:.55}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:var(--serif-peso);line-height:1.08;margin:0;letter-spacing:-.01em}
+em{font-style:italic}
+h1 em,h2 em{color:var(--marrom)}
+a{color:inherit}
+.rotulo{font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mudo);font-weight:500}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:18px;padding:12px 28px;background:var(--vidro);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .5s}
+.topo.rolou{border-bottom-color:var(--linha)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:18px;white-space:nowrap}
+.marca img{width:34px;height:34px}
+.topo nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.topo nav a{text-decoration:none;font-size:13px;color:var(--mudo);padding:6px 10px;border-radius:99px;white-space:nowrap;transition:color .2s,background .2s}
+.topo nav a:hover{color:var(--tinta);background:var(--papel2)}
+.trocador{display:flex;gap:4px;background:var(--papel2);border:1px solid var(--linha);border-radius:99px;padding:3px}
+.trocador button{border:0;background:transparent;font:inherit;font-size:12.5px;padding:6px 12px;border-radius:99px;cursor:pointer;color:var(--mudo);white-space:nowrap;transition:background .25s,color .25s}
+.trocador button.on{background:var(--tinta);color:var(--papel)}
+.tema{width:36px;height:36px;flex:none;border-radius:50%;border:1px solid var(--linha);background:var(--papel2);color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:transform .5s var(--ease)}
+.tema:hover{transform:rotate(-20deg)}
+.tema svg{width:17px;height:17px}
+.tema .lua{display:none}html.escuro .tema .sol{display:none}html.escuro .tema .lua{display:block}
+.versao{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:99px;border:1px solid var(--marrom);color:var(--marrom);white-space:nowrap}
+
+/* hero (cliente) */
+.hero{min-height:84vh;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:40px;max-width:1240px;margin:0 auto;padding:60px 28px 40px}
+.hero h1{font-size:clamp(44px,6.4vw,92px)}
+.hero p.lead{max-width:540px;color:var(--mudo);font-size:17px;margin:26px 0 0}
+.hero .logo-grande{width:min(380px,100%);justify-self:center;filter:drop-shadow(0 30px 50px rgba(60,50,30,.12))}
+.numeros{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);margin-bottom:56px}
+.numeros div{padding:24px 18px 22px 0}
+.numeros strong{display:block;font-family:var(--serif);font-weight:var(--serif-peso);font-size:clamp(34px,4vw,52px);line-height:1}
+.numeros small{color:var(--mudo);font-size:13px;display:block;margin-top:8px;max-width:230px}
+
+/* seções */
+section{max-width:1240px;margin:0 auto;padding:110px 28px 20px}
+.cab{display:grid;grid-template-columns:220px 1fr;gap:30px;margin-bottom:46px}
+.cab h2{font-size:clamp(36px,4.6vw,64px)}
+.cab p{color:var(--mudo);max-width:660px;margin:18px 0 0}
+h3.sub{font-size:clamp(26px,2.6vw,34px);margin:70px 0 22px}
+.nota{border-left:2px solid var(--marrom);padding:4px 0 4px 18px;color:var(--mudo);font-size:14.5px;max-width:820px;margin:30px 0}
+.nota b{color:var(--tinta);font-weight:600}
+
+/* identidade */
+.ident{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start}
+.ident img{width:100%;max-width:340px}
+.ident dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:14px 20px;font-size:15px}
+.ident dt{color:var(--mudo)}
+.ident dd{margin:0}
+.cores{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:6px}
+.cor{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;line-height:1.25}
+.cor i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(128,128,128,.25);flex:none}
+.cor small{display:block;color:var(--mudo);font-size:11.5px}
+.fontes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fonte{background:var(--papel2);border:1px solid var(--linha);border-radius:18px;padding:26px 24px 22px;cursor:pointer;transition:border-color .3s,transform .4s var(--ease),box-shadow .4s,background .5s}
+.fonte:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(60,50,30,.08)}
+.fonte.on{border-color:var(--tinta);box-shadow:0 0 0 1px var(--tinta)}
+.fonte .aa{font-size:72px;line-height:1;margin:10px 0 14px}
+.fonte .amostra{font-size:26px;line-height:1.15;margin-bottom:10px}
+.fonte .corpo{font-size:14px;color:var(--mudo);margin:0 0 16px}
+.fonte .nome{display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-top:1px solid var(--linha);padding-top:14px;font-size:13.5px}
+.fonte .nome a{color:var(--mudo);font-size:12.5px}
+.fonte .desc{font-size:13.5px;margin:10px 0 0}
+.fonte .escolhida{display:none;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600}
+.fonte.on .escolhida{display:inline}
+.locais{display:flex;flex-wrap:wrap;gap:8px}
+.locais span{border:1px solid var(--linha);background:var(--papel2);border-radius:99px;padding:7px 14px;font-size:13.5px}
+
+/* o que engaja: vídeos grandes para ler o texto */
+.estilos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.estilo{display:flex;flex-direction:column}
+.estilo video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#000;display:block}
+.estilo .n{font-family:var(--serif);font-size:15px;color:var(--mudo);margin-top:16px}
+.estilo h4{font-family:var(--serif);font-weight:var(--serif-peso);font-size:25px;line-height:1.1;margin:2px 0 8px}
+.estilo p{margin:0 0 12px;font-size:14.5px;color:var(--mudo)}
+.estilo .dado{font-family:var(--serif);font-size:30px;line-height:1}
+.estilo .dado small{display:block;font-family:var(--sans);font-size:12px;color:var(--mudo);margin-top:6px}
+.estilo .exemplo{font-size:12.5px;margin-top:8px;color:var(--mudo)}
+
+/* reels por perfil */
+.filtro{display:flex;gap:6px;margin:0 0 34px}
+.filtro button{border:1px solid var(--linha);background:transparent;font:inherit;font-size:13px;padding:7px 15px;border-radius:99px;cursor:pointer;color:var(--mudo);transition:all .25s}
+.filtro button.on{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+.perfis{--cols:6;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-flow:row dense;gap:44px 14px}
+.perfil{grid-column:span min(var(--n),var(--cols))}
+.perfil header{display:flex;flex-direction:column;justify-content:flex-end;min-height:86px;border-top:1px solid var(--tinta);padding-top:10px;margin-bottom:14px}
+.perfil header h4{font-family:var(--serif);font-weight:var(--serif-peso);font-size:22px;margin:0;line-height:1.1}
+.perfil header small{color:var(--mudo);font-size:12.5px}
+.lista{display:grid;grid-template-columns:repeat(min(var(--n),var(--cols)),minmax(0,1fr));gap:14px}
+.reel{display:flex;flex-direction:column}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+.reel .v{font-family:var(--serif);font-weight:var(--serif-peso);font-size:24px;line-height:1;margin:12px 0 4px}
+.reel .m{font-size:12.5px;color:var(--mudo);line-height:1.45}
+.reel .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{font-size:11px;padding:2px 9px;border-radius:99px;border:1px solid var(--linha);color:var(--mudo);text-decoration:none}
+.tag.d{border-color:var(--marrom);color:var(--marrom)}
+.botoes{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.btn{border:1px solid var(--linha);background:var(--papel2);font:inherit;font-size:12px;padding:5px 10px;border-radius:99px;cursor:pointer;color:var(--tinta);transition:all .2s}
+.btn:hover,.btn.on{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.painel{display:none;margin-top:10px;font-size:13px;line-height:1.5;border-top:1px solid var(--linha);padding-top:10px}
+.painel.aberto{display:block;animation:entra .45s var(--ease)}
+.painel h5{margin:10px 0 3px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600}
+@keyframes entra{from{opacity:0;filter:blur(6px);transform:translateY(6px)}to{opacity:1;filter:none;transform:none}}
+
+/* carrosséis */
+.refs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ref{background:var(--papel2);border:1px solid var(--linha);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ref .txt{padding:16px 16px 12px}
+.ref .q{font-family:var(--serif);font-weight:var(--serif-peso);font-size:26px;line-height:1}
+.ref .q small{font-family:var(--sans);font-size:12px;color:var(--mudo)}
+.ref p{margin:8px 0 0;font-size:13px;color:var(--mudo)}
+.ref p b{color:var(--tinta);font-weight:500}
+.ref iframe{width:100%;height:440px;border:0;border-top:1px solid var(--linha);background:#fff;display:block;margin-top:auto}
+.ideias{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;border-top:1px solid var(--linha)}
+.ideia{padding:24px 0 26px;border-bottom:1px solid var(--linha)}
+.ideia h4{font-family:var(--serif);font-weight:var(--serif-peso);font-size:24px;margin:0 0 8px;line-height:1.1}
+.ideia p{margin:0;font-size:14px;color:var(--mudo)}
+.ideia .ex{margin-top:12px;font-size:13px;border-left:2px solid var(--verde);padding-left:10px;color:var(--tinta)}
+
+/* plano em etapas */
+.fases{border-top:1px solid var(--linha)}
+.fase{border-bottom:1px solid var(--linha)}
+.fase summary{list-style:none;display:grid;grid-template-columns:110px 1fr 48px;gap:26px;align-items:center;padding:30px 0;cursor:pointer}
+.fase summary::-webkit-details-marker{display:none}
+.fase .n{font-family:var(--serif);font-size:78px;line-height:.85;color:var(--pedra)}
+.fase.agora .n{color:var(--verde)}
+.fase h4{font-family:var(--serif);font-weight:var(--serif-peso);font-size:30px;margin:0 0 8px;line-height:1.1}
+.fase .resumo{margin:0;color:var(--mudo);max-width:760px}
+.fase .lbl{display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:3px 10px;margin-bottom:10px;color:var(--pedra)}
+.fase.agora .lbl{color:var(--verde)}
+.seta{width:48px;height:48px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:transform .5s var(--ease),background .3s,border-color .3s}
+.seta svg{width:18px;height:18px}
+.fase summary:hover .seta{border-color:var(--tinta)}
+.fase[open] .seta{transform:rotate(180deg);background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.fase .mais{padding:0 0 40px 136px;animation:entra .6s var(--ease)}
+.fase .mais > p{color:var(--mudo);max-width:760px;margin:0 0 22px}
+.mais h5{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600;margin:30px 0 14px}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
+.passo{background:var(--papel2);border:1px solid var(--linha);border-radius:18px;padding:20px 18px}
+.passo svg{width:64px;height:64px;color:var(--verde);display:block;margin-bottom:14px}
+.passo b{display:block;font-family:var(--serif);font-weight:var(--serif-peso);font-size:20px;line-height:1.15;margin-bottom:6px}
+.passo span{font-size:13.5px;color:var(--mudo);display:block}
+.passo .quem{display:inline-block;margin-top:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--marrom);border:1px solid var(--marrom);border-radius:99px;padding:2px 8px}
+.depois{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:13.5px;color:var(--mudo)}
+.depois b{color:var(--tinta);font-weight:500}
+
+/* celular do exemplo de comentário */
+.exemplos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.celular{background:var(--papel2);border:1px solid var(--linha);border-radius:28px;padding:18px}
+.celular .tit{font-family:var(--serif);font-size:20px;margin:0 0 12px}
+.etapa{display:grid;grid-template-columns:28px 1fr;gap:12px;margin-top:14px}
+.etapa .c{width:28px;height:28px;border-radius:50%;background:var(--tinta);color:var(--papel);display:grid;place-items:center;font-size:12.5px;font-weight:600}
+.etapa .t{font-size:12.5px;color:var(--mudo);margin-bottom:6px}
+.ig{background:#fff;color:#111;border:1px solid #e3e3e3;border-radius:14px;overflow:hidden;font-size:13px}
+.ig .foto{height:120px;background:linear-gradient(160deg,#3f5a2b,#1d2a14 60%,#5b3a24);color:#F3EFE2;display:flex;align-items:flex-end;padding:12px;font-family:var(--serif);font-size:19px;line-height:1.1}
+.ig .leg{padding:9px 12px}
+.ig .leg b,.ig .cm b{font-weight:600}
+.ig .cm{padding:6px 12px;border-top:1px solid #eee}
+.dm{display:flex;flex-direction:column;gap:6px}
+.dm div{max-width:88%;padding:8px 12px;border-radius:16px;font-size:13px;line-height:1.4}
+.dm .ela{align-self:flex-end;background:#3797F0;color:#fff;border-bottom-right-radius:4px}
+.dm .nos{align-self:flex-start;background:#EFEFEF;color:#111;border-bottom-left-radius:4px}
+.porque{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px}
+.porque div{border-top:1px solid var(--tinta);padding-top:10px;font-size:13.5px;color:var(--mudo)}
+.porque b{display:block;color:var(--tinta);font-weight:500;margin-bottom:4px}
+
+/* whatsapp */
+.wa{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wa .m{background:var(--papel2);border:1px solid var(--linha);border-radius:18px;padding:16px}
+.wa .quando{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600}
+.wa h6{font-family:var(--serif);font-weight:var(--serif-peso);font-size:19px;margin:4px 0 0}
+.bolha{background:var(--bolha);color:var(--bolha-t);border-radius:14px 14px 14px 4px;padding:10px 12px;margin-top:10px;font-size:13.5px;white-space:pre-line}
+
+/* site de exemplo dentro de um navegador */
+.navegador{border:1px solid var(--linha);border-radius:18px;overflow:hidden;background:var(--papel2);box-shadow:0 30px 60px rgba(40,30,10,.10)}
+.navegador .barra{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--linha);font-size:12.5px;color:var(--mudo)}
+.navegador .barra i{width:11px;height:11px;border-radius:50%;background:var(--linha);display:inline-block}
+.navegador .url{flex:1;background:var(--papel);border-radius:99px;padding:5px 14px;text-align:center}
+.navegador .url b{color:var(--tinta);font-weight:500}
+.navegador .barra a{color:var(--tinta)}
+.navegador iframe{display:block;width:100%;height:720px;border:0;background:#ECEADF}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.trio div{border-top:1px solid var(--tinta);padding-top:10px;font-size:13.5px;color:var(--mudo)}
+.trio b{display:block;color:var(--tinta);font-weight:500;margin-bottom:4px}
+
+/* CRM de exemplo (app) */
+.app{display:grid;grid-template-columns:190px 1fr;min-height:640px;background:var(--papel2);border:1px solid var(--linha);border-radius:22px;overflow:hidden;font-size:13px;box-shadow:0 30px 60px rgba(40,30,10,.10)}
+.app-lado{background:var(--tinta);color:var(--papel);padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+.app-lado .lg{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:17px;margin:0 6px 18px}
+.app-lado .lg img{width:28px;background:#ECEADF;border-radius:50%}
+.app-lado button{display:flex;align-items:center;gap:10px;border:0;background:transparent;color:inherit;opacity:.7;font:inherit;font-size:13.5px;padding:9px 10px;border-radius:10px;cursor:pointer;text-align:left;transition:all .2s}
+.app-lado button svg{width:17px;height:17px;flex:none}
+.app-lado button:hover{opacity:1;background:rgba(255,255,255,.07)}
+.app-lado button.on{opacity:1;background:rgba(255,255,255,.13)}
+.app-lado button .bd{margin-left:auto;background:var(--verde);color:#fff;border-radius:99px;font-size:10.5px;padding:0 7px}
+.app-lado .rod{margin-top:auto;font-size:11px;opacity:.55;padding:0 8px;line-height:1.4}
+html.escuro .app-lado{background:#0C0B09;color:#ECE8DA}
+.app-main{display:flex;flex-direction:column;min-width:0}
+.app-topo{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--linha)}
+.app-topo b{font-family:var(--serif);font-weight:var(--serif-peso);font-size:21px;margin-right:auto}
+.app-topo .busca{border:1px solid var(--linha);border-radius:99px;padding:5px 14px;color:var(--mudo);font-size:12px;background:var(--papel)}
+.app-topo .av{width:30px;height:30px;border-radius:50%;background:var(--marrom);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:600}
+.aba{display:none;padding:18px;flex:1;min-height:0}
+.aba.on{display:block;animation:entra .4s var(--ease)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px}
+.kpi small{color:var(--mudo);font-size:11.5px;display:block}
+.kpi b{font-family:var(--serif);font-weight:var(--serif-peso);font-size:32px;line-height:1.1;display:block;margin-top:4px}
+.kpi i{font-style:normal;font-size:11.5px;color:var(--verde)}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px}
+.cartao h6{margin:0 0 12px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mudo);font-weight:500}
+.barras div{display:grid;grid-template-columns:86px 1fr 30px;gap:10px;align-items:center;margin-bottom:9px;font-size:12.5px}
+.barras span.b{height:10px;border-radius:99px;background:var(--linha);overflow:hidden;display:block}
+.barras span.b i{display:block;height:100%;background:var(--verde);border-radius:99px;width:0;transition:width 1.2s var(--ease)}
+.barras em{font-style:normal;text-align:right;color:var(--mudo)}
+.funil div{margin:0 auto 6px;background:var(--verde);color:#fff;border-radius:8px;padding:7px 12px;display:flex;justify-content:space-between;font-size:12.5px}
+.funil div:nth-child(2){background:color-mix(in srgb,var(--verde) 75%,var(--marrom))}
+.funil div:nth-child(3){background:var(--marrom)}
+.lista-at div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--linha);cursor:pointer}
+.lista-at div:last-child{border:0}
+.lista-at span{color:var(--mudo)}
+.lista-at div:hover b{text-decoration:underline}
+/* contatos */
+.contatos{display:grid;grid-template-columns:1fr 300px;gap:14px;height:100%}
+.kanban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-content:start}
+.col{background:color-mix(in srgb,var(--papel) 60%,transparent);border-radius:12px;padding:8px;min-height:380px;transition:background .2s}
+.col.sobre{background:color-mix(in srgb,var(--verde) 14%,transparent)}
+.col h6{margin:2px 4px 10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mudo);font-weight:500;display:flex;justify-content:space-between}
+.card{background:var(--papel2);border:1px solid var(--linha);border-radius:11px;padding:9px 10px;margin-bottom:8px;cursor:grab;line-height:1.35;transition:border-color .2s,transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(40,30,10,.08)}
+.card.sel{border-color:var(--tinta);box-shadow:0 0 0 1px var(--tinta)}
+.card.novo{animation:pisca 1.6s var(--ease)}
+@keyframes pisca{0%{background:color-mix(in srgb,var(--verde) 30%,var(--papel2))}100%{background:var(--papel2)}}
+.card b{display:block;font-size:13px}
+.card i{font-style:normal;color:var(--mudo);font-size:12px}
+.card .o{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.pill{font-size:10.5px;border-radius:99px;padding:1px 7px;border:1px solid var(--linha);color:var(--mudo);white-space:nowrap}
+.pill.seg{border-color:var(--verde);color:var(--verde)}
+.ficha{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px;overflow:auto;max-height:600px}
+.ficha .nm{font-family:var(--serif);font-weight:var(--serif-peso);font-size:23px;line-height:1.1}
+.ficha .sub{color:var(--mudo);font-size:12px;margin-top:2px}
+.ficha dl{margin:12px 0 0;display:grid;grid-template-columns:76px 1fr;gap:6px 10px}
+.ficha dt{color:var(--mudo)}
+.ficha dd{margin:0}
+.ficha h6{margin:16px 0 8px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600}
+.ficha .hist div{display:grid;grid-template-columns:44px 1fr;gap:8px;margin-bottom:5px;color:var(--mudo)}
+.ficha .hist div span:last-child{color:var(--tinta)}
+.buscar{width:100%;margin-top:14px;border:1px dashed var(--verde);background:transparent;color:var(--verde);font:inherit;font-size:13px;font-weight:500;padding:10px;border-radius:10px;cursor:pointer;transition:all .2s}
+.buscar:hover{background:var(--verde);color:#fff;border-style:solid}
+.etapas div{display:flex;gap:8px;align-items:center;color:var(--mudo);font-size:12.5px;margin:5px 0;opacity:.35;transition:opacity .3s}
+.etapas div.feito{opacity:1}
+.etapas div.feito::before{content:"✓";color:var(--verde);font-weight:700}
+.etapas div:not(.feito)::before{content:"·"}
+.achado{animation:entra .5s var(--ease)}
+.achado ul{margin:0;padding-left:16px}
+.achado li{margin-bottom:3px}
+.ia{background:var(--bolha);color:var(--bolha-t);border-radius:12px 12px 12px 4px;padding:10px 12px;margin-top:4px;font-size:12.5px;line-height:1.45}
+.enviar{margin-top:8px;border:0;background:#25D366;color:#fff;font:inherit;font-size:12.5px;font-weight:600;padding:8px 12px;border-radius:99px;cursor:pointer}
+.fonte-dado{font-size:11px;color:var(--mudo);margin-top:8px}
+/* reservas */
+.reservas{display:grid;grid-template-columns:1fr 260px;gap:14px}
+.cal-topo{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.cal-topo b{font-family:var(--serif);font-weight:var(--serif-peso);font-size:20px;min-width:170px}
+.cal-topo button{width:30px;height:30px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);color:var(--tinta);cursor:pointer}
+.cal-topo .leg{margin-left:auto;display:flex;gap:10px;font-size:11.5px;color:var(--mudo)}
+.cal-topo .leg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;background:var(--c)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .sem{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mudo);text-align:center;padding:4px 0}
+.dia{background:var(--papel);border:1px solid var(--linha);border-radius:9px;min-height:68px;padding:5px 6px;cursor:pointer;font-size:11px;position:relative;transition:border-color .2s}
+.dia:hover,.dia.sel{border-color:var(--tinta)}
+.dia.vazio{visibility:hidden}
+.dia .d{font-size:12px;color:var(--mudo)}
+.dia .r{display:block;margin-top:4px;border-radius:5px;padding:2px 5px;color:#fff;font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--c)}
+.dia.hoje .d{background:var(--tinta);color:var(--papel);border-radius:99px;padding:0 6px}
+.det{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px}
+.det .nm{font-family:var(--serif);font-weight:var(--serif-peso);font-size:21px;line-height:1.15;margin-bottom:8px}
+.det dl{margin:0;display:grid;grid-template-columns:70px 1fr;gap:5px 8px}
+.det dt{color:var(--mudo)}
+.det dd{margin:0}
+.det .btn{margin-top:12px}
+.ocup{margin-top:12px;font-size:12px;color:var(--mudo)}
+.ocup b{font-family:var(--serif);font-size:26px;color:var(--tinta);font-weight:var(--serif-peso)}
+/* conversas */
+.conversas{display:grid;grid-template-columns:240px 1fr;gap:0;border:1px solid var(--linha);border-radius:14px;overflow:hidden;min-height:520px;background:var(--papel)}
+.convs{border-right:1px solid var(--linha)}
+.conv{padding:11px 12px;border-bottom:1px solid var(--linha);cursor:pointer;display:grid;grid-template-columns:32px 1fr;gap:9px}
+.conv:hover,.conv.on{background:var(--papel2)}
+.conv .ic{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:600;background:var(--c)}
+.conv > div{min-width:0}
+.conv b{display:block;font-size:13px}
+.conv span{color:var(--mudo);font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thread{display:flex;flex-direction:column;gap:7px;padding:16px;overflow:auto;max-height:560px}
+.thread .t{align-self:center;font-size:11px;color:var(--mudo)}
+.msg{max-width:72%;padding:8px 12px;border-radius:14px;line-height:1.45;font-size:12.5px;animation:entra .35s var(--ease)}
+.msg.ela{align-self:flex-start;background:var(--papel2);border:1px solid var(--linha);border-bottom-left-radius:4px}
+.msg.nos{align-self:flex-end;background:var(--bolha);color:var(--bolha-t);border-bottom-right-radius:4px}
+.msg .ia-tag{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.65;margin-bottom:2px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);opacity:0;background:var(--tinta);color:var(--papel);padding:11px 18px;border-radius:99px;font-size:13.5px;z-index:99;transition:all .4s var(--ease);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* desenho das automações (n8n) */
+.fluxo-n8n{background:var(--papel2);border:1px solid var(--linha);border-radius:22px;padding:14px;background-image:radial-gradient(color-mix(in srgb,var(--mudo) 30%,transparent) 1px,transparent 1px);background-size:18px 18px}
+.fluxo-n8n svg{width:100%;height:auto;display:block}
+.fluxo-n8n .no{cursor:pointer}
+.fluxo-n8n .no rect.c{fill:var(--papel);stroke:var(--linha);stroke-width:1.2;transition:stroke .2s}
+.fluxo-n8n .no:hover rect.c,.fluxo-n8n .no.on rect.c{stroke:var(--tinta);stroke-width:2}
+.fluxo-n8n .no text{fill:var(--tinta);font-family:var(--sans);font-size:13px}
+.fluxo-n8n .no text.s{fill:var(--mudo);font-size:11px}
+.fluxo-n8n .col-t{fill:var(--mudo);font-family:var(--sans);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.fluxo-n8n path.l{fill:none;stroke:var(--pedra);stroke-width:1.6}
+.fluxo-n8n path.a{fill:none;stroke:var(--verde);stroke-width:2.2;stroke-dasharray:6 14;animation:corre 1.6s linear infinite}
+@keyframes corre{to{stroke-dashoffset:-40}}
+.parado .fluxo-n8n path.a{animation:none}
+.n8n-info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.n8n-info .cx{background:var(--papel2);border:1px solid var(--linha);border-radius:16px;padding:16px;font-size:14px}
+.n8n-info .cx b{font-family:var(--serif);font-weight:var(--serif-peso);font-size:20px;display:block;margin-bottom:4px}
+.n8n-info .cx span{color:var(--mudo)}
+@media(max-width:1000px){.app{grid-template-columns:1fr}.app-lado{flex-direction:row;overflow-x:auto;padding:8px}.app-lado .lg,.app-lado .rod{display:none}.kpis{grid-template-columns:1fr 1fr}.grade2,.contatos,.reservas,.conversas,.trio,.n8n-info{grid-template-columns:1fr}.kanban{grid-template-columns:1fr 1fr}.convs{border-right:0;border-bottom:1px solid var(--linha)}}
+.sozinho{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sozinho div{background:var(--papel2);border:1px solid var(--linha);border-radius:16px;padding:16px}
+.sozinho svg{width:34px;height:34px;color:var(--verde);display:block;margin-bottom:10px}
+.sozinho b{display:block;font-weight:500;margin-bottom:4px}
+.sozinho span{font-size:13.5px;color:var(--mudo)}
+
+/* só no painel do Daniel */
+.fazer{list-style:none;padding:0;margin:0;counter-reset:f;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px}
+.fazer li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--linha);font-size:14.5px}
+.fazer li::before{content:counter(f,decimal-leading-zero);font-family:var(--serif);font-size:20px;color:var(--verde);line-height:1.2}
+.fazer li span{color:var(--mudo);display:block;font-size:13px}
+.roteiros{width:100%;border-collapse:collapse;font-size:13.5px}
+.roteiros th,.roteiros td{padding:12px 12px 12px 0;border-bottom:1px solid var(--linha);text-align:left;vertical-align:top}
+.roteiros th{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mudo);font-weight:500;border-bottom-color:var(--tinta)}
+.roteiros video{width:84px;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000;display:block}
+.roteiros .g{font-family:var(--serif);font-size:18px;line-height:1.2}
+.roteiros ul{margin:0;padding-left:16px}
+.roteiros small{color:var(--mudo);display:block;margin-top:4px}
+table.custos{border-collapse:collapse;width:100%;font-size:14.5px}
+table.custos th,table.custos td{padding:14px 12px 14px 0;border-bottom:1px solid var(--linha);text-align:left;vertical-align:top}
+table.custos th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mudo);font-weight:500;border-bottom-color:var(--tinta)}
+
+/* versão compacta (Daniel) */
+body.compacto section{padding-top:64px}
+body.compacto .cab{grid-template-columns:180px 1fr;margin-bottom:26px;gap:20px}
+body.compacto .cab h2{font-size:clamp(28px,3vw,38px)}
+body.compacto .cab p{margin-top:8px;font-size:14.5px}
+body.compacto h3.sub{font-size:24px;margin:40px 0 14px}
+body.compacto .estilos{grid-template-columns:repeat(4,1fr);gap:14px}
+body.compacto .estilo video{aspect-ratio:4/5}
+body.compacto .estilo h4{font-size:20px}
+body.compacto .estilo p{font-size:13.5px}
+body.compacto .perfis{--cols:8;gap:30px 12px}
+body.compacto .reel .v{font-size:19px}
+body.compacto .fontes .aa{font-size:48px}
+body.compacto .fonte{padding:18px}
+body.compacto .ident{grid-template-columns:200px 1fr;gap:30px}
+body.compacto .numeros{margin-bottom:30px}
+body.compacto .fase summary{padding:20px 0;grid-template-columns:70px 1fr 40px}
+body.compacto .fase .n{font-size:52px}
+body.compacto .fase h4{font-size:24px}
+body.compacto .fase .mais{padding-left:96px}
+.topo-d{max-width:1240px;margin:0 auto;padding:46px 28px 0;display:flex;gap:26px;align-items:center}
+.topo-d img{width:92px}
+.topo-d h1{font-size:clamp(30px,3.4vw,44px)}
+.topo-d p{margin:6px 0 0;color:var(--mudo);font-size:14.5px}
+
+footer{max-width:1240px;margin:110px auto 0;padding:40px 28px 60px;border-top:1px solid var(--linha);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mudo);font-size:13px}
+footer .serif{font-size:28px;color:var(--tinta)}
+
+/* movimento: palavras e blocos entram desfocados */
+.palavra{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(.35em);transition:opacity .9s var(--ease),filter .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i) * 55ms)}
+.visto .palavra{opacity:1;filter:none;transform:none}
+.surge{opacity:0;filter:blur(10px);transform:translateY(46px) scale(.985);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.surge.visto{opacity:1;filter:none;transform:none}
+.parado .hero{min-height:780px}
+.parado .palavra,.parado .surge{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){.palavra,.surge{opacity:1;filter:none;transform:none;transition:none}body.trocando{filter:none;opacity:1}}
+
+@media(max-width:1000px){
+  .hero{grid-template-columns:1fr;min-height:auto}.hero .logo-grande{width:240px;order:-1}
+  .cab,body.compacto .cab{grid-template-columns:1fr;gap:6px}.ident,body.compacto .ident{grid-template-columns:1fr}
+  .fontes,.wa,.ideias,.refs,.estilos,body.compacto .estilos,.passos,.sozinho{grid-template-columns:1fr 1fr}
+  .numeros{grid-template-columns:1fr 1fr}.exemplos{grid-template-columns:1fr}
+  .crm{grid-template-columns:1fr}.colunas{grid-template-columns:1fr 1fr}
+  .perfis,body.compacto .perfis{--cols:4}
+  .fase .mais,body.compacto .fase .mais{padding-left:0}
+  .topo nav{display:none}.fazer{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .fontes,.wa,.ideias,.refs,.passos,.sozinho,.porque{grid-template-columns:1fr}
+  .perfis,body.compacto .perfis{--cols:2}
+  .fase summary,body.compacto .fase summary{grid-template-columns:50px 1fr 40px;gap:14px}.fase .n{font-size:44px}
+  .trocador button{padding:6px 8px;font-size:11.5px}.marca span{display:none}
+  .topo{padding:10px 14px;gap:8px;justify-content:space-between}.versao{display:none}
+  section,.hero,.topo-d{padding-left:18px;padding-right:18px}
+  .ident dl{grid-template-columns:1fr;gap:2px}.ident dd{margin-bottom:12px}
+  .roteiros thead{display:none}.roteiros tr{display:grid;grid-template-columns:90px 1fr;gap:4px 12px;border-bottom:1px solid var(--linha);padding:12px 0}.roteiros td{border:0;padding:0}.roteiros td:first-child{grid-row:span 4}
+}
+</style>
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio"><img src="marca/logo-completo.png" alt=""><span>Bosque Shalom</span></a>
+  <nav>
+    
+    <a href="#identidade">Identidade</a>
+    <a href="#engaja">O que engaja</a>
+    
+    <a href="#reels">Reels</a>
+    <a href="#carrosseis">Carrosséis</a>
+    <a href="#plano">Plano</a>
+    
+  </nav>
+  
+  <div class="trocador" id="trocador" aria-label="Escolher fonte">
+    <button data-par="a">Clássica</button>
+    <button data-par="b">Aconchegante</button>
+    <button data-par="c">Calma</button>
+  </div>
+  <button class="tema" id="tema" aria-label="Claro ou escuro" title="Claro ou escuro">
+    <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    <svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+  </button>
+</header>
+
+
+<div class="hero" id="inicio">
+  <div>
+    <div class="rotulo surge">Plano de Instagram · Tiny House · Rota Águas e Pedras</div>
+    <h1 class="anima" style="margin-top:22px">Um lugar de paz, <em>contado devagar.</em></h1>
+    <p class="lead surge">O que funciona para cabanas e tiny houses no Instagram, os vídeos que mais engajaram, como vai ser a cara do Bosque Shalom e o caminho até postar e responder sozinho.</p>
+  </div>
+  <img class="logo-grande surge" src="marca/logo-completo.png" alt="Logo Bosque Shalom · Tiny House">
+</div>
+
+
+
+
+
+<section id="identidade">
+  <div class="cab"><div class="rotulo">01 · Identidade</div><div><h2 class="anima">Terrosa, calma <em>e natural.</em></h2><p class="surge">O logo, as cores e as fontes. Escolha uma das três fontes: o site inteiro muda para você ver como fica.</p></div></div>
+  <div class="ident">
+    <img class="surge" src="marca/logo-completo.png" alt="Logo Bosque Shalom">
+    <dl class="surge">
+      <dt>Logo</dt><dd>Três árvores desenhadas à mão, lado a lado: uma cinza-clara, uma cinza com galhos em espinha e uma verde, todas com troncos marrons. Em volta, um arco marrom fino com uma argolinha embaixo, e em cima "Bosque Shalom · Tiny House" em letras serifadas que seguem a curva.</dd>
+      <dt>Estilo</dt><dd>Terroso, calmo e natural. Muito espaço vazio, fotos grandes e textos curtos.</dd>
+      <dt>Cores</dt><dd><div class="cores" id="cores"></div></dd>
+      <dt>Fonte</dt><dd id="fonte-atual"></dd>
+    </dl>
+  </div>
+  <h3 class="sub anima">Escolha a fonte</h3>
+  <div class="fontes" id="fontes"></div>
+</section>
+
+
+<section id="engaja">
+  <div class="cab"><div class="rotulo">02 · O que engaja</div><div><h2 class="anima">O que faz as pessoas <em>pararem.</em></h2><p class="surge">O nicho em números e os quatro estilos de reel que mais deram certo, cada um com o vídeo real. Números públicos, lidos no Instagram em 27/11/2026.</p></div></div>
+  <div class="numeros">
+    <div class="surge"><strong>5,4 mi</strong><small>views no reel mais forte do nicho: só drone, sem texto</small></div>
+    <div class="surge" style="--i:1"><strong>101 mil</strong><small>curtidas num reel de uma cabana, um fogo aceso e uma frase</small></div>
+    <div class="surge" style="--i:2"><strong>6,3 mil</strong><small>curtidas no melhor carrossel de cabana que encontramos</small></div>
+    <div class="surge" style="--i:3"><strong>22</strong><small>reels de referência estudados, de 12 perfis do nicho</small></div>
+  </div>
+  <div class="estilos" id="estilos"></div>
+  <p class="nota surge"><b>Na prática:</b> quem traz gente nova é o reel. O carrossel quase não viraliza nesse nicho; ele serve para quem já segue, para salvar e para comentar.</p>
+</section>
+
+
+
+<section id="reels">
+  <div class="cab"><div class="rotulo">03 · Reels de referência</div><div><h2 class="anima">22 vídeos que <em>funcionaram.</em></h2><p class="surge">Agrupados por perfil. Embaixo de cada vídeo: views, curtidas, comentários e quantas vezes ele passou do número de seguidores do perfil (quanto maior, mais saiu da bolha).</p></div></div>
+  <div class="filtro" id="filtro">
+    <button class="on" data-f="todos">Todos</button>
+    <button data-f="nao">Sem drone</button>
+    <button data-f="sim">Com drone</button>
+  </div>
+  <div class="perfis" id="perfis"></div>
+</section>
+
+<section id="carrosseis">
+  <div class="cab"><div class="rotulo">04 · Carrosséis</div><div><h2 class="anima">Fotos que vendem <em>uma estadia.</em></h2><p class="surge">Os carrosséis que mais deram certo em cabanas e perfis de viagem, e as ideias para o Bosque.</p></div></div>
+  <div class="refs" id="refs"></div>
+  
+  <h3 class="sub anima">Ideias para o Bosque</h3>
+  <div class="ideias" id="ideias"></div>
+</section>
+
+<section id="plano">
+  <div class="cab"><div class="rotulo">05 · Plano</div><div><h2 class="anima">Do primeiro post à <em>reserva no automático.</em></h2><p class="surge">Começamos simples: nós produzimos e vocês postam. Depois, aos poucos, o que é repetitivo passa a acontecer sozinho. Toque em cada etapa para ver como funciona.</p></div></div>
+  <div class="fases">
+
+    <details class="fase agora surge" open>
+      <summary><div class="n">1</div><div><span class="lbl">Começamos aqui</span><h4>Programar os posts</h4><p class="resumo">Nós gravamos, editamos e deixamos tudo pronto numa pasta do Google Drive. O dono do Instagram baixa e posta.</p></div><div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div></summary>
+      <div class="mais">
+        <p>No começo, a postagem fica com vocês: assim o Instagram continua nas suas mãos e ninguém precisa passar senha. Toda semana a pasta recebe os vídeos e carrosséis prontos, cada um com a legenda e o dia certo de postar.</p>
+        <div class="passos">
+          <div class="passo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="6" width="24" height="44" rx="5"/><circle cx="32" cy="18" r="5"/><path d="M28 44h8"/><path d="M8 54c8-6 14-6 24 0s16 6 24 0"/></svg><b>Gravamos no Bosque</b><span>Fim de tarde, noite acesa, ofurô, fogueira, trilha e cachoeira.</span><span class="quem">nós</span></div>
+          <div class="passo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="52" height="34" rx="4"/><path d="M6 38h52"/><path d="M14 42h10M28 42h18"/><path d="M27 22l10 6-10 6z"/><path d="M22 54h20"/></svg><b>Editamos vídeos e carrosséis</b><span>Texto na tela, música e o gancho dos estilos que mais engajam.</span><span class="quem">nós</span></div>
+          <div class="passo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a4 4 0 0 1 4-4h14l6 6h24a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z"/><path d="M32 46V30"/><path d="M25 37l7-7 7 7"/></svg><b>Subimos no Google Drive</b><span>Uma pasta por semana: o arquivo, a legenda pronta e a data de postar.</span><span class="quem">nós</span></div>
+          <div class="passo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="4" width="28" height="56" rx="6"/><rect x="22" y="12" width="20" height="20" rx="2"/><path d="M27 40c0-2 2-3 3.5-3S32 38 32 38s0-1 1.5-1 3.5 1 3.5 3c0 3-5 6-5 6s-5-3-5-6z"/></svg><b>O dono posta</b><span>Abre a pasta no celular, baixa o arquivo, cola a legenda e publica no dia marcado.</span><span class="quem">vocês</span></div>
+        </div>
+        <div class="depois">→ <span><b>Mais para a frente</b> a postagem também fica automática, no horário certo (etapa 5).</span></div>
+      </div>
+    </details>
+
+    <details class="fase surge">
+      <summary><div class="n">2</div><div><span class="lbl">Em seguida</span><h4>Comentário vira mensagem no direct</h4><p class="resumo">O post pede para comentar uma palavra. Quem comenta recebe sozinho, no direct, o que foi prometido.</p></div><div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div></summary>
+      <div class="mais">
+        <p>É o "comente a palavra". A pessoa não precisa mandar mensagem nem esperar resposta: ela comenta e, em segundos, chega no direct dela uma mensagem do Bosque com o que o post prometeu. Veja dois exemplos:</p>
+        <div class="exemplos">
+          <div class="celular"><div class="tit">Exemplo 1 · datas e valores</div>
+            <div class="etapa"><div class="c">1</div><div><div class="t">O post termina pedindo o comentário</div><div class="ig"><div class="foto">5 motivos para trocar a cidade por uma tiny house</div><div class="leg"><b>bosqueshalom</b> …e o motivo 5 é acordar com a mata. 🌿 <b>Comente BOSQUE</b> que eu te mando as datas livres e os valores.</div></div></div></div>
+            <div class="etapa"><div class="c">2</div><div><div class="t">A pessoa comenta a palavra</div><div class="ig"><div class="cm"><b>marina.souza</b> BOSQUE 😍</div><div class="cm"><b>bosqueshalom</b> Te mandei no direct, Marina! 💚</div></div></div></div>
+            <div class="etapa"><div class="c">3</div><div><div class="t">Chega sozinho no direct dela</div><div class="dm"><div class="nos">Oi, Marina! Que bom que você gostou do Bosque 🌲 As datas livres de dezembro são 6, 13 e 20. A diária para o casal é a partir de R$ X, com ofurô, fogueira e cinema ao ar livre.</div><div class="nos">Quer que eu veja uma dessas datas para você?</div><div class="ela">Quero o dia 13!</div></div></div></div>
+          </div>
+          <div class="celular"><div class="tit">Exemplo 2 · um guia de presente</div>
+            <div class="etapa"><div class="c">1</div><div><div class="t">O post oferece um guia</div><div class="ig"><div class="foto">O que fazer na Rota Águas e Pedras</div><div class="leg"><b>bosqueshalom</b> Cachoeiras, vinícolas e as pedras de ametista. <b>Comente ROTA</b> e receba o guia completo.</div></div></div></div>
+            <div class="etapa"><div class="c">2</div><div><div class="t">A pessoa comenta</div><div class="ig"><div class="cm"><b>joao.e.bia</b> ROTA</div></div></div></div>
+            <div class="etapa"><div class="c">3</div><div><div class="t">Recebe o guia e um convite</div><div class="dm"><div class="nos">Oi, João! Aqui está o guia da Rota Águas e Pedras 🗺️ [link do guia]</div><div class="nos">E se quiserem uma base no meio da mata para o passeio, o Bosque tem datas livres. Posso mandar os valores?</div></div></div></div>
+          </div>
+        </div>
+        <h5>Por que funciona</h5>
+        <div class="porque">
+          <div><b>Mais alcance</b>Cada comentário mostra ao Instagram que o post interessa, e ele mostra o post para mais gente.</div>
+          <div><b>Conversa aberta</b>A pessoa já está no direct do Bosque. Daqui para a reserva é um passo.</div>
+          <div><b>Contato guardado</b>Quem comentou fica registrado, com o que pediu, para o Bosque falar de novo na hora certa.</div>
+        </div>
+      </div>
+    </details>
+
+    <details class="fase surge">
+      <summary><div class="n">3</div><div><span class="lbl">Depois</span><h4>Mensagens automáticas no WhatsApp</h4><p class="resumo">O hóspede recebe a mensagem certa na hora certa: antes de chegar, na estadia e depois de ir embora. Sem ninguém precisar lembrar.</p></div><div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div></summary>
+      <div class="mais">
+        <p>As mensagens têm o jeito do Bosque: calmas, calorosas e sem cara de robô. O que está entre chaves é preenchido sozinho com o nome e o horário de cada hóspede. Por exemplo:</p>
+        <div class="wa" id="wa"></div>
+      </div>
+    </details>
+
+    <details class="fase surge">
+      <summary><div class="n">4</div><div><span class="lbl">Também</span><h4>Um site para captar reservas</h4><p class="resumo">Uma página do Bosque, com fotos grandes e um formulário curto. Quem preenche vira contato e recebe as datas livres no WhatsApp.</p></div><div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div></summary>
+      <div class="mais">
+        <p>O Instagram desperta a vontade; o site transforma essa vontade em contato. Ele vai no link da bio, nos stories e nos anúncios. Abaixo está um exemplo funcionando, com as fotos do anúncio do Bosque. Pode rolar, clicar e preencher o formulário: <b>o pedido aparece no CRM da etapa 5</b>.</p>
+        <div class="navegador">
+          <div class="barra"><i></i><i></i><i></i><div class="url"><b>bosqueshalom</b>.com.br</div><a href="exemplo-site.html" target="_blank" rel="noopener">abrir em tela cheia ↗</a></div>
+          <iframe id="site-ex" src="exemplo-site.html" title="Exemplo de site do Bosque Shalom" loading="lazy"></iframe>
+        </div>
+        <div class="trio">
+          <div><b>Reserva direta</b>Quem reserva pelo site fala direto com vocês, sem a taxa da plataforma.</div>
+          <div><b>Cada pedido vira contato</b>Nome, cidade, ocasião e quantas noites entram sozinhos no CRM.</div>
+          <div><b>Resposta em minutos</b>A mensagem com as datas livres sai no WhatsApp na hora, até de madrugada.</div>
+        </div>
+      </div>
+    </details>
+
+    <details class="fase surge">
+      <summary><div class="n">5</div><div><span class="lbl">No fim</span><h4>Tudo num lugar só</h4><p class="resumo">Contatos, conversas, reservas e o calendário do Airbnb num painel só, com o Instagram, o WhatsApp e as postagens funcionando sozinhos.</p></div><div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div></summary>
+      <div class="mais">
+        <p>Um CRM é uma lista de clientes inteligente: cada pessoa que comentou, preencheu o site, mandou mensagem ou se hospedou aparece ali, com de onde veio, o que pediu e em que ponto está. Este é um exemplo que funciona, <b>com dados fictícios</b>: troque as abas, arraste os contatos entre as colunas, abra um dia do calendário e toque em "Buscar informações".</p>
+        <div class="app" id="app">
+          <aside class="app-lado">
+            <div class="lg"><img src="marca/logo-completo.png" alt="">Bosque CRM</div>
+            <button class="on" data-aba="painel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Painel</button>
+            <button data-aba="contatos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="4"/><path d="M2 21c1-4 4-6 7-6s6 2 7 6"/><path d="M16 4a4 4 0 0 1 0 8M19 15c1.5 1 2.5 3 3 6"/></svg>Contatos <span class="bd" id="bd-contatos">3</span></button>
+            <button data-aba="reservas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Reservas</button>
+            <button data-aba="conversas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4z"/></svg>Conversas <span class="bd">2</span></button>
+            <div class="rod">Exemplo com dados fictícios.<br>Nomes, cidades e valores inventados.</div>
+          </aside>
+          <div class="app-main">
+            <div class="app-topo"><b id="app-tit">Painel</b><span class="busca">Buscar contato…</span><span class="av">AK</span></div>
+            <div class="aba on" data-aba="painel" id="aba-painel"></div>
+            <div class="aba" data-aba="contatos"><div class="contatos"><div class="kanban" id="kanban"></div><div class="ficha" id="ficha"></div></div></div>
+            <div class="aba" data-aba="reservas"><div class="reservas"><div><div class="cal-topo"><button id="cal-ant" aria-label="Mês anterior">‹</button><b id="cal-mes"></b><button id="cal-prox" aria-label="Próximo mês">›</button><div class="leg"><span style="--c:#FF5A5F">Airbnb</span><span style="--c:var(--verde)">Direto</span><span style="--c:var(--pedra)">Bloqueado</span></div></div><div class="cal" id="cal"></div></div><div class="det" id="det"></div></div></div>
+            <div class="aba" data-aba="conversas"><div class="conversas"><div class="convs" id="convs"></div><div class="thread" id="thread"></div></div></div>
+          </div>
+        </div>
+        <p class="nota"><b>Buscar informações:</b> quando alguém entra em contato, o sistema junta o que é público (o perfil aberto do Instagram, a cidade, o DDD do WhatsApp) com o que a pessoa contou. Com isso a IA sabe se ela mora perto ou vem de longe, se viaja muito, se nunca ficou numa tiny house ou se tem uma data especial, e escreve a mensagem certa para ela. Só entra o que é público ou o que a própria pessoa informou.</p>
+
+        
+        <h5>Como tudo se conecta</h5>
+        <p>Quem liga as peças é o n8n, uma ferramenta de automação. Cada caixinha abaixo é um passo; as linhas mostram o caminho que a informação faz. Toque numa caixinha para ver o que ela faz.</p>
+        <div class="fluxo-n8n"><svg id="n8n" viewBox="0 0 1060 500" role="img" aria-label="Desenho das automações ligadas pelo n8n"></svg></div>
+        <div class="n8n-info"><div class="cx" id="n8n-cx"><b>Toque numa caixinha</b><span>Cada uma é um passo da automação.</span></div><div class="cx"><b>Exemplo do caminho</b><span>Marina comenta BOSQUE → o n8n busca o perfil público dela (Porto Alegre, posta viagens) → a IA escreve sugerindo 2 noites e o guia da Rota → chega no direct dela → ela entra no CRM → os donos recebem o aviso no WhatsApp.</span></div></div>
+
+        <h5>O que passa a funcionar sozinho</h5>
+        <div class="sozinho">
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="28" height="26" rx="3"/><path d="M6 16h28M14 4v8M26 4v8"/><path d="M15 25l4 4 7-8"/></svg><b>Postagens automáticas</b><span>Os posts aprovados saem sozinhos no dia e na hora certos, direto no Instagram.</span></div>
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h24a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H18l-7 6v-6H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z"/><path d="M13 19h14"/></svg><b>Instagram respondendo</b><span>Comentário com palavra vira direct, e as perguntas comuns ganham resposta na hora.</span></div>
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="14"/><path d="M14 27l1.5-5A7 7 0 1 1 18 25z"/></svg><b>WhatsApp dos hóspedes</b><span>As mensagens antes, durante e depois da estadia saem sozinhas.</span></div>
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="10"/><path d="M26 26l8 8"/></svg><b>Cada contato pesquisado</b><span>Cidade, distância e perfil de viagem, para a resposta já falar do que a pessoa precisa.</span></div>
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="28" height="26" rx="3"/><path d="M6 16h28"/><path d="M12 22h4M18 22h4M24 22h4M12 28h4"/></svg><b>Calendário do Airbnb junto</b><span>As reservas do Airbnb e as diretas no mesmo calendário, sem marcar duas vezes.</span></div>
+          <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="24" height="28" rx="3"/><path d="M13 14h14M13 20h14M13 26h8"/></svg><b>Resumo para os donos</b><span>Todo dia, no WhatsApp: novos contatos, reservas e conversas paradas.</span></div>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+
+
+<footer>
+  <div><div class="serif">Bosque Shalom</div>Tiny House · Frederico Westphalen e Ametista do Sul, RS</div>
+  <div>Dados públicos do Instagram lidos em 27/11/2026.<br><a href="https://www.instagram.com/bosqueshalom/" target="_blank" rel="noopener">@bosqueshalom</a></div>
+</footer>
+
+<script>
+if(location.search.includes('parado')) document.documentElement.classList.add('parado');
+const DANIEL = false;
+const DATA = {"marca": {"nome": "Bosque Shalom · Tiny House", "slogan_bio": "O seu lugar de paz na Rota Águas e Pedras em Frederico Westphalen e Ametista do Sul / RS. A primeira Tiny House do norte do RS.", "instagram": "https://www.instagram.com/bosqueshalom/", "airbnb": "https://www.airbnb.com.br/rooms/1121352810393679500", "logo": {"descricao": "Três árvores estilizadas (cinza, marrom e verde) dentro de um arco circular fino; texto curvo 'BOSQUE SHALOM · TINY HOUSE' em caixa alta serifada.", "arquivo_provisorio": null, "pendente": "Exportado do Canva em PNG (recorte da página 1 do slide, fundo creme, 540x690 px). Ideal: logo com fundo transparente; Canva pede plano Pro.", "arquivo": "marca/logo-bosque-shalom.png"}, "cores": [{"nome": "Verde-oliva (fundo do guia)", "hex": "#587038"}, {"nome": "Verde-folha (árvore do logo)", "hex": "#5A723C"}, {"nome": "Marrom madeira (troncos do logo)", "hex": "#725442"}, {"nome": "Cinza-pedra (árvore do logo)", "hex": "#8A8478"}, {"nome": "Cinza-claro", "hex": "#C0BAAE"}, {"nome": "Creme (fundo)", "hex": "#DEDECC"}, {"nome": "Preto da tiny house", "hex": "#16110F", "aprox": true}], "tipografia": "Títulos serifados de alto contraste, estilo Cormorant (ex.: 'SEJA BEM-VINDO', 'Sobre a Tiny House'); selo em caixa alta serifada espaçada. Confirmar o nome exato da fonte no Canva.", "estilo": "Terroso, calmo, natural: fundo verde-oliva ou creme, fio fino em volta do conteúdo, fotos com cantos arredondados, madeira escura e luzes quentes de noite.", "dados_anfitrioes": "Augusto e Katiuska (Superhosts, 3 anos); Airbnb 5,0 em 10 avaliações; 'Preferido dos hóspedes'."}, "reels": {"_nota": "Dados públicos lidos do Instagram em 2026-11-27 (curtidas, comentários, views, seguidores). Os 22 vídeos foram baixados em 480p-720p (referencias/reels/) e assistidos por folhas de quadros (referencias/folhas/): texto na tela, cortes e cenas são do que se vê nos quadros, 1 a cada 2,5 s. Não ouvi o áudio de nenhum; fala e música vêm do nome da faixa. 'por_que' é hipótese minha, não dado. Razão = views / seguidores.", "grupos": [{"perfil": "atalaiadapinguela", "seguidores": 362000, "nome": "Atalaia da Pinguela", "reels": [{"id": "C5qnk5XL_ZG", "data": "2024-04-12", "duracao_s": 24, "views": 5379127, "curtidas": 384000, "comentarios": 1322, "musica": "M83 · Outro", "texto_na_tela": "nenhum", "estrutura": "Só drone, sem pessoas e sem texto: voo baixo lateral junto às cabanas de madeira em torre com ofurô no deck, depois subida mostrando todo o conjunto no campo ao entardecer.", "por_que": "Uma ideia só, imagem rara (cabanas em torre com ofurô sobre lago), nenhuma explicação; a legenda só fala de reserva. Funciona como 'meu Deus, onde é isso?'.", "drone": "sim"}]}, {"perfil": "cabanascoffeehuts", "seguidores": 70000, "nome": "Cabanas Coffee Huts", "reels": [{"id": "C2AS2cqu5U2", "data": "2024-01-12", "duracao_s": 71, "views": 89632, "curtidas": 9190, "comentarios": 155, "musica": "Áudio original (narração da criadora @luzandona; colaboração)", "texto_na_tela": "legenda palavra por palavra da narração ('distante menos de 1 hora e 20 min de Porto Alegre', 'banheira', 'café da manhã', 'tem até...')", "estrutura": "Tour narrado de 71 s: drone da cabana A-frame no morro, lago com carpas, placa 'Cabanas Coffee Huts', criadora na varanda, banheira com cortina, café da manhã, TV, lareira a lenha, telescópio, binóculos, animais da propriedade, drone de fechamento.", "por_que": "Mostra distância de Porto Alegre logo no começo e lista os extras (telescópio, café, banheira). Longo, mas a legenda na tela segura quem assiste sem som.", "drone": "sim"}]}, {"perfil": "cabana.28", "seguidores": 19000, "nome": "Cabana 28 (Gramado)", "reels": [{"id": "DCxeHx8uI-g", "data": "2024-11-24", "duracao_s": 29, "views": null, "curtidas": null, "comentarios": null, "musica": "(não identificada)", "texto_na_tela": "nenhum", "estrutura": "Só drone: aproximação da cabana A-frame preta com céu azul, órbita ao redor da casa, afastamento até a mata inteira, e finaliza com a casa acesa ao entardecer.", "por_que": "Números ocultos pelo dono, então não dá para medir. Mostra o padrão 'drone de dia + drone ao entardecer com a casa acesa'.", "drone": "sim"}, {"id": "DKGJWDJvVEH", "data": "2025-05-25", "duracao_s": 54, "views": 10317, "curtidas": 704, "comentarios": 23, "musica": "Áudio original (narração)", "texto_na_tela": "legenda da narração: 'Encontramos uma cabana na cidade de Gramado - RS', 'imersa na natureza e com banheira de hidromassagem', 'Cabana 28 pode ser seu próximo destino', 'agora envia para quem vai te levar', 'na cidade mais charmosa do Brasil'", "estrutura": "Tour de 54 s: drone de abertura, casal de roupão no fire pit com varal de luzes, quarto com janela gigante, café da manhã no deck, lareira a lenha, cozinha, casal na manta olhando as montanhas, drone de fechamento. Termina pedindo para enviar a quem vai te levar.", "por_que": "Tem pessoas (casal) vivendo a cena e fecha com 'envia para quem vai te levar'. Alcance modesto (10 mil) para o tamanho do perfil.", "drone": "sim"}]}, {"perfil": "cabanaalameda", "seguidores": 193000, "nome": "Cabana Alameda (Cambará do Sul)", "reels": [{"id": "DWo-rIpChRm", "data": "2026-04-02", "duracao_s": 16, "views": 496779, "curtidas": 101000, "comentarios": 744, "musica": "Gregory Alan Isakov · Sweet Heat Lightning", "texto_na_tela": "'Uma cabana, um fogo aceso e zero pressa.'", "estrutura": "UM plano fixo de 16 s, sem corte: cabana A-frame com varal de luzes entre pinheiros, fogueira em pedras e duas cadeiras com pele. Um homem desce, avança o fogo, senta com uma taça. Texto único e curto no meio.", "por_que": "Zero corte, uma frase de seis palavras, e a ação (alguém ajeitando o fogo e sentando) dá vida ao quadro. É o formato mais fácil de repetir no Bosque.", "drone": "nao"}, {"id": "DQFhKgViWst", "data": "2025-10-21", "duracao_s": 12, "views": 12113, "curtidas": 1452, "comentarios": 37, "musica": "Ocie Elliott · Forest Floor", "texto_na_tela": "nenhum", "estrutura": "Mesmo plano fixo noturno da fogueira com a cabana ao fundo, um casal sentado e alguém chega e se junta. Sem texto.", "por_que": "Mesma cena do viral, mas sem texto e sem gancho: 12 mil views contra 497 mil. Mostra que o texto e a ação fazem a diferença.", "drone": "nao"}, {"id": "DRryTzBChOj", "data": "2025-11-30", "duracao_s": 10, "views": 15434, "curtidas": 1140, "comentarios": 22, "musica": "Áudio original", "texto_na_tela": "'Uma cabana na mata, só descanso e ar puro'", "estrutura": "Homem com caneca ao lado das cadeiras com cachorro, close do fogo, cabana entre pinheiros e dois cachorros deitados no chão.", "por_que": "Texto simples e cenas paradas; resultado mediano. O animal ajuda no clima.", "drone": "nao"}, {"id": "DcZkM5MKJWm", "data": "2026-08-23", "duracao_s": 15, "views": 5149, "curtidas": 681, "comentarios": 19, "musica": "Arcade Fire, Owen Pallett · Dimensions", "texto_na_tela": "'O off-line que precisamos.'", "estrutura": "Cabana entre pinheiros, close do ofurô borbulhando atrás de uma treliça, plano largo da floresta com cachorros passando.", "por_que": "Frase curta tipo 'tudo que precisamos'; resultado baixo.", "drone": "nao"}, {"id": "Ddt65kUKaU7", "data": "2026-09-25", "duracao_s": 14, "views": 4555, "curtidas": 641, "comentarios": 6, "musica": "John Denver · Take Me Home, Country Roads", "texto_na_tela": "'Que nunca nos falte tempo para contemplar um fim de tarde.'", "estrutura": "Pôr do sol sobre o campo, cabana entre pinheiros, mesa com xadrez verde, vinho sendo servido e queijos junto à fogueira, ofurô, cabana acesa com fumaça.", "por_que": "Frase longa e poética, imagens variadas; baixo alcance.", "drone": "nao"}]}, {"perfil": "suegrigolo", "seguidores": 59000, "nome": "Jeniffer Sue Grigolo (marketing para hospedagens)", "reels": [{"id": "DCcGYCquyKd", "data": "2024-11-16", "duracao_s": 13, "views": 692783, "curtidas": 117000, "comentarios": 222, "musica": "Áudio original (colaboração com @tessarorifugiodelbosco e @vasconcelospesca)", "texto_na_tela": "'“É só mais um Airbnb na serra gaúcha”' sobre a criadora rindo na mata; depois 'O Airbnb:' sobre a cabana A-frame iluminada à noite", "estrutura": "Gancho de contraste em 13 s: a criadora fingindo o comentário de quem não acredita, com a mão na boca de riso, e corte seco para a revelação da cabana em luzes à noite.", "por_que": "Cria uma expectativa baixa que a imagem seguinte desmente (efeito 'você não ia acreditar'). A mesma hospedagem rendeu 1,2 mil views no perfil próprio.", "drone": "nao"}, {"id": "DZa9lTmgWa5", "data": "2026-06-10", "duracao_s": 14, "views": 170127, "curtidas": 26000, "comentarios": 160, "musica": "Don McLean · American Pie", "texto_na_tela": "'Amiga, pelo whats tá ruim de conversar... bora reservar uma cabana pra gente fofocar em paz enquanto assa (queima) uns marshmallows? :)'", "estrutura": "Plano aéreo/quase fixo de 14 s de uma cabana A-frame com deck, duas amigas assando marshmallow numa fogueira de deck. Texto como mensagem de WhatsApp.", "por_que": "A frase fala com uma pessoa específica (a amiga) e vira convite para marcar alguém. Nicho claro: viagem de amigas.", "drone": "sim"}, {"id": "DgILZuZzsqt", "data": "2026-11-24", "duracao_s": 24, "views": 2439, "curtidas": 239, "comentarios": 1, "musica": "Ella Langley · Choosin' Texas", "texto_na_tela": "'50% do tempo sonhando com manhãs assim e os outros 50% do tempo, trabalhando para viver manhãs assim'", "estrutura": "POV de uma manhã de 24 s: descendo a escada de madeira, banheira na janela, olhando a vista pelo vidro, chaleira, caneca 'VERUM' na mão vendo o campo.", "por_que": "Frase de meme de rotina (muito comum), mas views baixas nesse vídeo; formato POV rende mais quando a criadora tem público próprio.", "drone": "nao"}]}, {"perfil": "verumcabanas", "seguidores": 58000, "nome": "Verum Cabanas (São Vendelino)", "reels": [{"id": "CxT-NDUr2nT", "data": "2023-09-17", "duracao_s": 70, "views": 5828, "curtidas": 453, "comentarios": 36, "musica": "Áudio original (trilha da marca)", "texto_na_tela": "logo 'VERUM Cabanas, São Vendelino RS-BR' no começo", "estrutura": "Comercial de 70 s muito bem produzido: logo sobre musgo, drone e closes da cabana, rio, hidromassagem, lareira, fondue, pipoca, waffles, escada, estrelas, café da manhã de cesta. Sem pessoas no rosto, sem texto de gancho.", "por_que": "Bonito demais para o tamanho: 70 s sem gancho nos primeiros 2 s e sem frase. Views baixas apesar da produção alta.", "drone": "parcial"}, {"id": "DYp9p4_pF-T", "data": "2026-05-22", "duracao_s": 13, "views": 3828, "curtidas": 720, "comentarios": 1, "musica": "Moby · The Last Day (feat. Skylar Grey)", "texto_na_tela": "'aos olhos certos, isso aqui é melhor do que qualquer balada' + 'Verum Cabanas, Serra Gaúcha'", "estrutura": "Cabana A-frame à noite, fogo em close, taças, brinde com a luz do fogo. Texto fixo o vídeo todo.", "por_que": "A frase compara com balada (ângulo de festa), cenas escuras; views baixas.", "drone": "nao"}, {"id": "DaLGCH7JPzt", "data": "2026-06-29", "duracao_s": 7, "views": 1564, "curtidas": 67, "comentarios": 2, "musica": "Seafret (sped up + slowed) · Atlantis", "texto_na_tela": "'minha agenda dos sonhos:' 8h, 11h, 15h, 18h", "estrutura": "7 s com horários na tela: 8h janela da cabana, 11h mulher lendo junto ao rio, 15h ofurô no deck, 18h varanda à noite. Quatro cenas, quatro horários.", "por_que": "Formato 'agenda do dia' é bom e fácil de copiar; este rendeu pouco, mas a estrutura vale testar com mais gancho.", "drone": "nao"}, {"id": "DeKqF6aJucU", "data": "2026-10-06", "duracao_s": 12, "views": 16822, "curtidas": 3098, "comentarios": 12, "musica": "Cade Biers · I Got Jesus", "texto_na_tela": "'Se o caminho for bonito, a companhia for boa, e o destino for um lugar no meio da natureza, nem precisa explicar o resto. Convite aceito!'", "estrutura": "Dentro do carro olhando o GPS, depois a cabana ao anoitecer, deck com ofurô e fogo.", "por_que": "Começa na viagem, não na cabana (clima de road trip); frase longa lida no vídeo todo.", "drone": "nao"}]}, {"perfil": "tessarorifugiodelbosco", "seguidores": 34000, "nome": "Tessaro Rifugio del Bosco", "reels": [{"id": "DUd9cBPEeA6", "data": "2026-02-07", "duracao_s": 23, "views": 1244, "curtidas": 68, "comentarios": 4, "musica": "Penguin Piano · The Interstellar Experience", "texto_na_tela": "'ISSO É' (no primeiro quadro)", "estrutura": "Montagem cinematográfica quente de 23 s: varal de luzes, cabana A-frame iluminada, mulher subindo a trilha de pedra, mesa, fogo em close, banheira na janela, café da manhã sendo preparado.", "por_que": "A mesma hospedagem teve 693 mil views no perfil de @suegrigolo e 47 mil no de @amantesdeestrada. No próprio perfil, 1,2 mil: prova de que quem conta a história importa.", "drone": "nao"}]}, {"perfil": "amantesdeestrada", "seguidores": 395000, "nome": "Verônica | viajante", "reels": [{"id": "DZ8fciMKYWt", "data": "2026-06-23", "duracao_s": 68, "views": 46929, "curtidas": 9011, "comentarios": 76, "musica": "Áudio original (narração, colaboração com @tessarorifugiodelbosco)", "texto_na_tela": "legenda da narração ('escondida', 'literalmente cercada', 'italiana', 'cabana Tessaro', 'tem os parreirais de uva', 'perfeita pra casais')", "estrutura": "Tour narrado de 68 s: cabana A-frame no meio da mata, quarto e cozinha, banheira na janela, deck e fogueira, mesa de café já montada pelos anfitriões, parreirais, drone vertical de fechamento.", "por_que": "A criadora tem 395 mil seguidores e o vídeo teve só 47 mil views: bom exemplo de que seguidores não garantem alcance. A legenda longa traz o preço, o que ajuda a salvar.", "drone": "sim"}]}, {"perfil": "embarquenanossaviagem", "seguidores": 27000, "nome": "Embarque na Nossa Viagem", "reels": [{"id": "DdAQBhbOkOd", "data": "2026-09-07", "duracao_s": 13, "views": 9000, "curtidas": 1010, "comentarios": 9, "musica": "Ella Langley · Choosin' Texas (colaboração com @cabanaalameda)", "texto_na_tela": "'“Farmar aura” versão adulto: Se isolar numa cabana no meio do mato, com todo o conforto possível, pra poder descansar das SIX da manhã até as SEVEN da noite.'", "estrutura": "Trend de meme 'farmar aura' adaptada: mão com caneca na varanda, pessoa na cadeira junto à fogueira, churrasco na brasa, cabana vazia.", "por_que": "Pega carona num meme ('farmar aura') e vira desejo adulto; seguidores 27 mil e 9 mil views (0,3x), nada de especial.", "drone": "nao"}]}, {"perfil": "cabanasaofrancisco", "seguidores": 70000, "nome": "Cabana São Francisco", "reels": [{"id": "Db_qftulYfE", "data": "2026-08-12", "duracao_s": 9, "views": 2126, "curtidas": 99, "comentarios": 5, "musica": "Little to Nothing · To The Moon", "texto_na_tela": "'E se pegássemos a estrada pra passar uns dias aqui?'", "estrutura": "Um plano fixo de 9 s da cabana A-frame acesa ao anoitecer, com luzes de jardim e piscina em primeiro plano. Só texto.", "por_que": "Mesma ideia da Alameda (plano fixo + frase), mas imagem mais estática e frase genérica; 2 mil views para 70 mil seguidores.", "drone": "nao"}]}, {"perfil": "chalerefugiodacolina", "seguidores": 12000, "nome": "Chalé Refúgio da Colina", "reels": [{"id": "DXp0AETjXfg", "data": "2026-04-27", "duracao_s": 20, "views": 816, "curtidas": 50, "comentarios": 2, "musica": "Father John Misty · Real Love Baby (criador @owilliamfagundes, 658 seguidores)", "texto_na_tela": "'Festas? prefiro uma aventura no meio da natureza'", "estrutura": "POV de quadriciclo em estrada de terra entre pinheiros, parada, casal na moto passando pelo chalé branco.", "por_que": "Perfil pequeno e vídeo de um criador de 658 seguidores; pouco alcance. Vale como ideia de atividade (passeio).", "drone": "nao"}, {"id": "DX2s3gguaDI", "data": "2026-05-02", "duracao_s": 27, "views": 1884, "curtidas": 98, "comentarios": 12, "musica": "Good Neighbours · Home", "texto_na_tela": "nenhum", "estrutura": "Cinematográfico quente de 27 s ao pôr do sol: bilhete escrito à mão com vinho, mulher caminhando na casa, quadriciclo, ovelhas, trilha com varal de luzes, mesa com fogueira, lua sobre a cabana.", "por_que": "Lindo e com ritmo, mas sem texto/gancho e de perfil pequeno: 1,9 mil views. Referência de estética para o feed, não de alcance.", "drone": "nao"}]}]}, "carrosseis": {"_nota": "Fotos e carrosséis dos 12 posts mais recentes de 13 perfis do nicho (cabanas, tiny houses, criadores de viagem), lidos do Instagram em 2026-11-27 (só curtidas e comentários públicos; fotos e carrosséis não mostram views). Só entram posts com 150 curtidas ou mais. Em 29 dos 144 posts os donos escondem as curtidas. Resultado honesto: nesse nicho, carrossel quase nunca viraliza (o maior tem 6,3 mil curtidas contra 101 mil do reel mais forte). Para buscar carrosséis realmente virais precisamos de perfis maiores de turismo/viagem, outros nichos ou o histórico antigo (a busca olhou só os 12 mais recentes de cada perfil).", "perfis_olhados": ["cabanaalameda", "atalaiadapinguela", "suegrigolo", "verumcabanas", "cabana.28", "cabanascoffeehuts", "tessarorifugiodelbosco", "amantesdeestrada", "glamping.cabanasdovale", "cabana.maia", "cabanasaofrancisco", "luzandona"], "perfis_sem_dados": ["tinyhousepassauna (a página não carregou os posts sem login)"], "posts": [{"id": "DCwjIKQpTbg", "tipo": "carrossel", "perfil": "atalaiadapinguela", "curtidas": 6266, "comentarios": 75, "data": "2024-11-24", "tema": "Acomodação específica ('Torre Casal'): lista os benefícios (vista, banheira de hidromassagem) para o verão", "aprender": "Um carrossel por acomodação, com os benefícios na legenda e fotos do ofurô; o mais forte do conjunto"}, {"id": "DLP30xis_bC", "tipo": "carrossel", "perfil": "atalaiadapinguela", "curtidas": 3583, "comentarios": 54, "data": "2025-06-23", "tema": "Novidade: 'agora todas as nossas cabanas contam com banheira'", "aprender": "Anunciar uma novidade com a seleção de fotos"}, {"id": "DfwwvZJn5oI", "tipo": "carrossel", "perfil": "amantesdeestrada", "curtidas": 1988, "comentarios": 41, "data": "2026-11-15", "tema": "Guia completo + roteiro de 4 dias (viagem, não hospedagem)", "aprender": "'Guia completo' funciona como formato salvável; serve de modelo para 'Guia da Rota Águas e Pedras'"}, {"id": "DeUXCEioME_", "tipo": "carrossel", "perfil": "amantesdeestrada (parceria com duo.por.ai)", "curtidas": 1943, "comentarios": 44, "data": "2026-10-10", "tema": "Sul do Chile: paisagens bonitas 'pertinho do Brasil'", "aprender": "Frase de surpresa geográfica no título"}, {"id": "DbYkufBDk9d", "tipo": "carrossel", "perfil": "cabanaalameda (post de hóspede @carolineavilars)", "curtidas": 1365, "comentarios": 3, "data": "2026-07-29", "tema": "Hóspede falando da recepção", "aprender": "Conteúdo de hóspede marcando o perfil entra no feed"}, {"id": "DAI9Y8OOIxo", "tipo": "carrossel", "perfil": "cabanasaofrancisco", "curtidas": 763, "comentarios": 28, "data": "2024-09-20", "tema": "Cabana 02: lista de itens (piscina exclusiva, lareira, hidromassagem)", "aprender": "Lista com check por acomodação"}, {"id": "DNiUxDbxW3f", "tipo": "carrossel", "perfil": "cabana.28 (casal Diego e Sabrina, @biazacph)", "curtidas": 516, "comentarios": 42, "data": "2025-08-19", "tema": "História de casal que se hospedou/ensaio", "aprender": "Histórias de casais reais geram comentário (42 numa conta de 19 mil)"}, {"id": "Cyo94PuN5K1", "tipo": "carrossel", "perfil": "cabana.maia", "curtidas": 361, "comentarios": 22, "data": "2023-10-20", "tema": "'Tudo aqui já foi sonho um dia': história da construção", "aprender": "Bastidores/história dos donos"}, {"id": "DWua2RyEadH", "tipo": "carrossel", "perfil": "cabana.28", "curtidas": 287, "comentarios": 12, "data": "2026-04-04", "tema": "'Muita gente pergunta: e se chover?' (quebra de objeção)", "aprender": "Responder dúvida comum em carrossel (e se chover?, tem sinal?, é seguro?)"}, {"id": "DUn06_2kQOz", "tipo": "carrossel", "perfil": "tessarorifugiodelbosco (post do fotógrafo @magnussfilms)", "curtidas": 250, "comentarios": 16, "data": "2026-02-11", "tema": "Ensaio de casal no local", "aprender": "Ensaios fotográficos como conteúdo (o Bosque já tem destaque 'Ensaios')"}, {"id": "DeCKiUzFs-a", "tipo": "carrossel", "perfil": "cabanaalameda", "curtidas": 204, "comentarios": 8, "data": "2026-10-03", "tema": "O lugar para eternizar momentos especiais (ensaio)", "aprender": "Mesmo tema de ensaio"}]}, "grandes": {"_nota": "Carrosséis dos 12 posts mais recentes de perfis grandes de turismo, lidos em 2026-11-27 (só curtidas públicas). Perfis lidos: melhoresdestinos, quantocustaviajar, airbnb, ecocharme, janelasabertas, viajenaviagem, viagemeturismo, tripadvisor, booking. Sem dados: hurb, amantesdeviagem, airbnbbrasil, tinyhousepassauna. Resultado: nas contas grandes os carrosséis recentes têm poucas centenas de curtidas ou escondem o número; não achei carrossel realmente viral. Link: https://www.instagram.com/p/<id>/", "posts": [{"id": "DgA_LyTGjGT", "perfil": "viagemeturismo", "curtidas": 837, "comentarios": 9, "data": "2026-11-21", "tema": "Lucerna, Suíça: lago e montanhas"}, {"id": "DeZT4-OHGoD", "perfil": "janelasabertas", "curtidas": 785, "comentarios": 99, "data": "2026-10-12", "tema": "Texto opinativo sobre o país (muito comentado)"}, {"id": "DcgV2slHMH9", "perfil": "janelasabertas", "curtidas": 765, "comentarios": 95, "data": "2026-08-26", "tema": "História pessoal: o que acontece quando a gente se permite mudar"}, {"id": "DgQz2Y1HSNY", "perfil": "airbnb", "curtidas": 717, "comentarios": 7, "data": "2026-11-26", "tema": "Tóquio: bosque de bambu"}, {"id": "DgI-nLpHZng", "perfil": "airbnb", "curtidas": 690, "comentarios": 32, "data": "2026-11-24", "tema": "História de hóspede: lua de mel perto de onde a avó cresceu"}, {"id": "DgLrb0cnYRx", "perfil": "airbnb", "curtidas": 612, "comentarios": 37, "data": "2026-11-25", "tema": "Lista: 6 motivos para viajar a Tóquio pela comida"}, {"id": "DgQb2EOAOjy", "perfil": "viagemeturismo", "curtidas": 427, "comentarios": 4, "data": "2026-11-26", "tema": "Évora, Portugal"}, {"id": "DfXrk6Zm2pS", "perfil": "viajenaviagem", "curtidas": 201, "comentarios": 156, "data": "2026-11-05", "tema": "Natal Luz de Gramado: novidades (156 comentários)"}]}};
+if(DANIEL) document.body.classList.add('compacto');
+
+const fmt = n => n==null ? 'oculto' : n>=1e6 ? (n/1e6).toFixed(1).replace('.',',')+' mi' : n>=1e3 ? (n/1e3).toFixed(n>=1e5?0:1).replace('.',',').replace(',0','')+' mil' : String(n);
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $ = s => document.querySelector(s);
+const acharReel = id => { for(const g of DATA.reels.grupos) for(const r of g.reels) if(r.id===id) return [g,r]; return [null,null]; };
+const embed = (id,h) => `<iframe loading="lazy" src="https://www.instagram.com/p/${id}/embed" title="Post do Instagram" style="height:${h}px"></iframe>`;
+const prm = new URLSearchParams(location.search);
+
+/* ---------- claro / escuro ---------- */
+function usarTema(t){document.documentElement.classList.toggle('escuro',t==='escuro');try{localStorage.setItem('bosque-tema',t)}catch(e){}}
+let temaSalvo='claro'; try{temaSalvo=localStorage.getItem('bosque-tema')||'claro'}catch(e){}
+usarTema(prm.get('tema')||temaSalvo);
+$('#tema').onclick=()=>usarTema(document.documentElement.classList.contains('escuro')?'claro':'escuro');
+
+/* ---------- fontes ---------- */
+const PARES = [
+  {k:'a', serif:'Gambetta', sans:'Satoshi', titulo:'Clássica e elegante', desc:'Serifa clássica com um itálico marcante. Passa sofisticação, com cara de hotel boutique.', ls:'gambetta', ln:'satoshi'},
+  {k:'b', serif:'Erode', sans:'General Sans', titulo:'Mais aconchegante', desc:'Serifa suave e quente. Mais acolhedora, com cara de cabana e de casa.', ls:'erode', ln:'general-sans'},
+  {k:'c', serif:'Sentient', sans:'Switzer', titulo:'Mais calma e minimalista', desc:'Traço leve e delicado, com muito respiro. A mais tranquila das três.', ls:'sentient', ln:'switzer'}
+];
+const fs = s => `https://www.fontshare.com/fonts/${s}`;
+$('#fontes').innerHTML = PARES.map((p,i)=>`
+  <div class="fonte surge" style="--i:${i}" data-par="${p.k}">
+    <div class="rotulo">Opção ${i+1} <span class="escolhida">· em uso</span></div>
+    <div class="aa" style="font-family:'${p.serif}',serif">Aa</div>
+    <div class="amostra" style="font-family:'${p.serif}',serif">Um lugar de paz, <em>contado devagar.</em></div>
+    <p class="corpo" style="font-family:'${p.sans}',sans-serif">Ofurô com cromoterapia, cinema ao ar livre, fogueira e trilha até a cachoeira.</p>
+    <div class="nome"><span><b>${p.serif}</b> + ${p.sans}</span><span><a href="${fs(p.ls)}" target="_blank" rel="noopener">${p.serif}</a> · <a href="${fs(p.ln)}" target="_blank" rel="noopener">${p.sans}</a></span></div>
+    <p class="desc">${p.titulo}. ${p.desc}</p>
+  </div>`).join('');
+
+function usarPar(k, animar){
+  const p = PARES.find(x=>x.k===k) || PARES[0];
+  const aplicar = () => {
+    document.body.classList.remove('par-a','par-b','par-c');
+    document.body.classList.add('par-'+p.k);
+    document.querySelectorAll('[data-par]').forEach(el=>el.classList.toggle('on', el.dataset.par===p.k));
+    $('#fonte-atual').innerHTML = `<span class="serif" style="font-size:22px">${p.serif}</span> nos títulos e <b>${p.sans}</b> no texto. <span style="color:var(--mudo)">${p.titulo}.</span>`;
+    try{localStorage.setItem('bosque-par',p.k)}catch(e){}
+  };
+  if(!animar || matchMedia('(prefers-reduced-motion: reduce)').matches) return aplicar();
+  document.body.classList.add('trocando');
+  setTimeout(()=>{aplicar(); requestAnimationFrame(()=>document.body.classList.remove('trocando'));}, 300);
+}
+document.querySelectorAll('[data-par]').forEach(el=>el.addEventListener('click',()=>usarPar(el.dataset.par,true)));
+let parSalvo='a'; try{parSalvo=localStorage.getItem('bosque-par')||'a'}catch(e){}
+usarPar(prm.get('par')||parSalvo,false);
+
+/* ---------- identidade ---------- */
+$('#cores').innerHTML = DATA.marca.cores.map(c=>
+  `<div class="cor" title="Clique para copiar" onclick="navigator.clipboard&&navigator.clipboard.writeText('${c.hex}')"><i style="background:${c.hex}"></i><span>${esc(c.nome.replace(/ \(.*\)/,''))}<small>${c.hex}</small></span></div>`).join('');
+
+/* ---------- o que engaja ---------- */
+const ESTILOS = [
+  {id:'C5qnk5XL_ZG', t:'Uma imagem rara, e mais nada', p:'Drone rente à cabana, subindo até revelar tudo. Sem texto, com música que cresce devagar. Dá o "meu Deus, onde é isso?".'},
+  {id:'DCcGYCquyKd', t:'Quebra de expectativa', p:'O texto desafia ("É só mais um Airbnb na serra gaúcha") e o corte seguinte revela o lugar à noite.'},
+  {id:'DWo-rIpChRm', t:'Um plano fixo, um fogo, uma frase', p:'Uma cena só, sem corte: alguém ajeita o fogo e senta. Uma frase curta na tela. Dá para gravar com celular, sem drone.'},
+  {id:'DZa9lTmgWa5', t:'Uma situação que a pessoa reconhece', p:'O texto parece mensagem de WhatsApp entre amigas e vira convite para marcar alguém nos comentários.'}
+];
+$('#estilos').innerHTML = ESTILOS.map((e,i)=>{
+  const [g,r]=acharReel(e.id);
+  return `<div class="estilo surge" style="--i:${i}">
+    <video src="referencias/reels/${e.id}.mp4" muted loop playsinline controls preload="metadata" data-auto></video>
+    <div class="n">0${i+1}</div><h4>${e.t}</h4><p>${e.p}</p>
+    <div class="dado">${fmt(r.views)} <small>views · ${fmt(r.curtidas)} curtidas · ${fmt(r.comentarios)} comentários</small></div>
+    <div class="exemplo">Exemplo: <a href="https://www.instagram.com/reel/${e.id}/" target="_blank" rel="noopener">@${esc(g.perfil)}</a>, ${g.seguidores.toLocaleString('pt-BR')} seguidores</div>
+  </div>`}).join('');
+
+/* ---------- reels por perfil ---------- */
+const grupos = DATA.reels.grupos;
+function reelCard(g,r,k){
+  const q = r.views && g.seguidores ? r.views/g.seguidores : null;
+  const razao = q==null ? null : q.toFixed(q<1?2:1).replace('.',',')+'x';
+  const dtag = r.drone==='sim' ? '<span class="tag d">com drone</span>' : r.drone==='parcial' ? '<span class="tag d">drone em parte</span>' : '<span class="tag">sem drone</span>';
+  return `<article class="reel surge" style="--i:${k}" data-drone="${r.drone}">
+    <video controls preload="metadata" playsinline src="referencias/reels/${r.id}.mp4"></video>
+    <div class="v">${r.views==null?'views ocultas':fmt(r.views)+' views'}</div>
+    <div class="m">${r.curtidas==null?'curtidas ocultas':fmt(r.curtidas)+' curtidas'} · ${r.comentarios==null?'—':fmt(r.comentarios)+' coment.'}${razao?`<br>${razao} os seguidores`:''} · ${r.duracao_s} s</div>
+    <div class="tags">${dtag}<a class="tag" href="https://www.instagram.com/reel/${r.id}/" target="_blank" rel="noopener">abrir post</a></div>
+    <div class="botoes"><button class="btn">Como é feito</button></div>
+    <div class="painel"><h5>Como é feito</h5>${esc(r.estrutura)}<h5>Texto na tela</h5>${esc(r.texto_na_tela)}<h5>Música</h5>${esc(r.musica)}<h5>Por que funciona (nossa leitura)</h5>${esc(r.por_que)}</div>
+  </article>`;
+}
+function renderReels(f){
+  $('#perfis').innerHTML = grupos.map(g=>{
+    const rs = g.reels.filter(r=> f==='todos' || (f==='sim' ? r.drone!=='nao' : r.drone==='nao'));
+    if(!rs.length) return '';
+    return `<div class="perfil" style="--n:${rs.length}"><header><h4>${esc(g.nome)}</h4><small><a href="https://www.instagram.com/${g.perfil}/" target="_blank" rel="noopener">@${esc(g.perfil)}</a> · ${fmt(g.seguidores)} seguidores</small></header>
+      <div class="lista">${rs.map((r,k)=>reelCard(g,r,k)).join('')}</div></div>`;
+  }).join('');
+  observar('#perfis .surge');
+}
+$('#perfis').addEventListener('click',ev=>{
+  const b=ev.target.closest('.btn'); if(!b) return;
+  const p=b.closest('.reel').querySelector('.painel');
+  b.classList.toggle('on', p.classList.toggle('aberto'));
+});
+const conta=f=>grupos.reduce((n,g)=>n+g.reels.filter(r=>f==='sim'?r.drone!=='nao':r.drone==='nao').length,0);
+document.querySelectorAll('#filtro button').forEach(b=>{
+  if(b.dataset.f!=='todos') b.textContent+=` (${conta(b.dataset.f)})`;
+  b.onclick=()=>{document.querySelectorAll('#filtro button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderReels(b.dataset.f)};
+});
+
+
+
+/* ---------- carrosséis ---------- */
+// fora: Lucerna (Suíça); posts do Airbnb (os embeds abrem em branco; o de 690 curtidas é a foto dos anfitriões)
+const FORA = ['DgA_LyTGjGT','DgQz2Y1HSNY','DgI-nLpHZng'];
+const refs = DATA.carrosseis.posts.slice(0,6)
+  .concat(DATA.grandes.posts.filter(p=>!FORA.includes(p.id) && p.perfil!=='airbnb' && !p.perfil.startsWith('janelasabertas')).slice(0,2));
+$('#refs').innerHTML = refs.map((p,i)=>`<div class="ref surge" style="--i:${i%4}"><div class="txt">
+  <div class="q">${fmt(p.curtidas)} <small>curtidas · ${p.comentarios} comentários</small></div>
+  <p><b>@${esc(p.perfil.split(' ')[0])}</b> · ${esc(p.tema)}</p>${p.aprender?`<p>${esc(p.aprender)}</p>`:''}</div>${embed(p.id,440)}</div>`).join('');
+
+const IDEIAS = [
+  ['Foto que continua','Uma foto larga da tiny house, do cinema ao ar livre ou da sanga, cortada em 2 ou 3 quadrados que se emendam ao arrastar.','Capa: a tiny house à esquerda. Arrastou: a mata e a fogueira continuam a mesma foto.'],
+  ['Colagem sobreposta','Uma foto sobre a outra. Ao arrastar, a segunda entra e a primeira sai.','O ofurô aceso por cima da mata ao entardecer.'],
+  ['Lista do que levar','O que levar para um fim de semana no Bosque.','Fecha com: "Comente LISTA e eu mando o checklist completo no direct."'],
+  ['Motivos para dormir na mata','Uma lista curta, uma foto por motivo.','"5 motivos para trocar a cidade por uma tiny house". Fecha com: "Comente BOSQUE e eu mando datas e valores."'],
+  ['E se chover?','Responde a dúvida mais comum de quem vai para a mata.','Ofurô na chuva, lareira, cinema coberto e livro na rede.'],
+  ['Guia da Rota Águas e Pedras','O que fazer em Frederico Westphalen e Ametista do Sul, com o Bosque como base.','Fecha com: "Comente ROTA e eu mando o guia."']
+];
+$('#ideias').innerHTML = IDEIAS.map((x,i)=>`<div class="ideia surge" style="--i:${i%3}"><h4>${x[0]}</h4><p>${x[1]}</p><div class="ex">Exemplo: ${x[2]}</div></div>`).join('');
+
+/* ---------- WhatsApp ---------- */
+const MSGS = [
+ ['3 dias antes','Confirmação e como chegar','Oi, {nome}! Aqui é o Bosque Shalom 🌿\nFalta pouco para a sua estadia na nossa tiny house. Segue o caminho de chegada, o horário do check-in ({checkin}) e o que levar. Qualquer dúvida é só responder aqui.'],
+ ['No dia, perto do check-in','Boas-vindas','Hoje é o dia, {nome}! Já está tudo pronto: ofurô, lareira e a rede esperando por vocês. A chegada é a partir das {checkin}. Se atrasar, é só avisar que a gente espera 🌲'],
+ ['Na primeira noite','Chegaram bem?','Chegaram bem, {nome}? Se precisarem de alguma coisa (lenha, cobertor, horário do cinema ao ar livre), é só mandar mensagem.'],
+ ['Manhã seguinte, por volta das 9h','Bom dia','Bom dia, {nome}! ☀️ Como foi a noite aí na mata? Dormiram bem? Precisam de algo para o café ou para o dia? Temos dicas de trilha e da cachoeira, se quiserem.'],
+ ['Tarde do dia','Sugestão para o dia','A tarde está boa para a cachoeira da sanga. À noite, que tal acender a fogueira e ver um filme no cinema ao ar livre? Se quiserem, deixo tudo preparado.'],
+ ['1 a 2 horas antes do check-out','Despedida e árvore de lembranças','{nome}, que pena que vocês já vão, foi muito bom ter vocês aqui 💚\nAntes de partir, deixem uma lembrancinha na nossa árvore de lembranças, ela guarda a história de todo mundo que passou pelo Bosque.'],
+ ['1 dia depois','Agradecimento e avaliação','Chegaram bem em casa? Obrigado pela companhia! Se puderem, contem como foi no Airbnb, isso ajuda muito um lugar pequeno como o nosso. E se postarem fotos, marquem @bosqueshalom 🌿'],
+ ['Cerca de 60 dias depois','Volta e ocasiões','Faz um tempinho que vocês passaram por aqui. Vem aí uma data especial? Temos a caixinha romântica e datas livres. Quer que eu envie as opções?'],
+ ['Quem parou de responder','Retomar a conversa','Oi, {nome}! Vi que a gente estava conversando sobre a estadia no Bosque. Ficou alguma dúvida? Posso mandar fotos novas ou ver outra data. Sem pressa 🌿']
+];
+$('#wa').innerHTML = MSGS.map(m=>`<div class="m"><div class="quando">${esc(m[0])}</div><h6>${esc(m[1])}</h6><div class="bolha">${esc(m[2])}</div></div>`).join('');
+
+/* ---------- CRM de exemplo (dados fictícios) ---------- */
+const toast = t => { let el=$('#toast'); if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)} el.textContent=t; el.classList.add('on'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('on'),2600); };
+const ETAPAS = [['novo','Novo contato'],['valores','Pediu valores'],['reserva','Reserva feita'],['hospedou','Já se hospedou']];
+const CONTATOS = [
+ {id:1,nome:'Marina Souza',etapa:'novo',origem:'Instagram',resumo:'Comentou BOSQUE',insta:'@marina.souza',zap:'(51) 9 ••••-2231',quer:'Fim de semana em dezembro, casal',
+  hist:[['10:02','Comentou BOSQUE no post "5 motivos"'],['10:02','Recebeu datas e valores no direct'],['10:15','Respondeu: "Quero o dia 13!"']],
+  achou:{cidade:'Porto Alegre, RS',km:'cerca de 420 km · 5 h de carro',sinais:['Casal; posta viagens de carro pela Serra Gaúcha','Nunca postou nada de tiny house ou cabana','Bio fala de "fugir da rotina"'],seg:['Vem de longe','Primeira vez em tiny house'],
+   como:'Para quem dirige 5 horas, 1 noite é pouco: sugerir 2 noites e mandar o guia da Rota para valer a viagem. Explicar em 1 linha como é a tiny house.',
+   msg:'Oi, Marina! Como vocês vêm de Porto Alegre, a gente indica 2 noites: dá para curtir o ofurô sem pressa e ainda conhecer as cachoeiras da Rota Águas e Pedras. Te mando o roteiro? E se for a primeira vez numa tiny house: é uma casa pequena e completa, com a cama de frente para a mata 🌿'}},
+ {id:2,nome:'João e Bia',etapa:'novo',origem:'Instagram',resumo:'Pediu o guia da Rota',insta:'@joao.e.bia',zap:'(55) 9 ••••-0912',quer:'Ainda não sabe a data',
+  hist:[['ontem','Comentou ROTA'],['ontem','Recebeu o guia no direct']],
+  achou:{cidade:'Frederico Westphalen, RS',km:'cerca de 5 km · 10 min',sinais:['Moram na cidade; posts de passeios de fim de semana','Aniversário de namoro em janeiro (post público do ano passado)'],seg:['Mora na região','Data especial'],
+   como:'Não precisa vender a viagem, e sim a "fuga de uma noite" sem sair da cidade. Lembrar do aniversário de namoro e oferecer a caixinha romântica.',
+   msg:'Oi, João e Bia! Vocês nem precisam pegar estrada: em 10 minutos estão no meio da mata 🌲 Que tal uma noite no meio da semana, só para desligar? E se o aniversário de namoro for em janeiro, a caixinha romântica deixa tudo pronto. Quer ver as datas?'}},
+ {id:3,nome:'Carla M.',etapa:'novo',origem:'WhatsApp',resumo:'"Aceita pet?"',insta:'@carlamtrips',zap:'(49) 9 ••••-7710',quer:'Viajar com o cachorro',
+  hist:[['09:41','Mandou: "Oi! Vocês aceitam pet?"']],
+  achou:{cidade:'Chapecó, SC',km:'cerca de 110 km · 1 h 40',sinais:['Tem um golden retriever (aparece em quase todas as fotos)','Viaja de carro, fins de semana curtos'],seg:['Tem pet','Fim de semana'],
+   como:'Responder primeiro a dúvida, com a regra certa do Bosque sobre pet. Depois sugerir um sábado com volta no domingo, já que é perto.',
+   msg:'Oi, Carla! [Resposta sobre pet com a regra do Bosque.] Como vocês estão a menos de 2 horas, dá para vir no sábado e voltar no domingo sem cansar. Quer que eu veja os próximos fins de semana livres?'}},
+ {id:4,nome:'Rafael T.',etapa:'valores',origem:'Site',resumo:'Aniversário da esposa',insta:'@rafael.tonin',zap:'(54) 9 ••••-4408',quer:'2 noites em janeiro, surpresa',
+  hist:[['seg','Preencheu o formulário do site'],['seg','Recebeu valores no WhatsApp'],['ter','Perguntou da decoração']],
+  achou:{cidade:'Passo Fundo, RS',km:'cerca de 180 km · 2 h 30',sinais:['Ocasião: aniversário da esposa (contou no formulário)','Posta fotos de jantares e vinhos'],seg:['Data especial'],
+   como:'Focar na surpresa: caixinha romântica, espumante e a mesa posta à noite. Ele gosta de vinho: oferecer uma garrafa da região.',
+   msg:'Rafael, para o aniversário dela a gente prepara a caixinha romântica: flores, espumante e a mesa posta perto do fogo. Se quiser, deixamos também um vinho da região esperando. Fecho o dia 9 de janeiro para vocês?'}},
+ {id:5,nome:'Luana P.',etapa:'valores',origem:'Instagram',resumo:'Sem resposta há 3 dias',insta:'@luanapelomundo',zap:'(41) 9 ••••-5583',quer:'Pediu valores de dezembro',
+  hist:[['sáb','Pediu valores no direct'],['sáb','Recebeu os valores'],['hoje','Sem resposta há 3 dias']],
+  achou:{cidade:'Curitiba, PR',km:'cerca de 560 km',sinais:['Viaja muito: 12 destinos marcados neste ano','Segue vários perfis de cabanas e glamping'],seg:['Viaja muito','Vem de longe'],
+   como:'Ela já viu muita cabana: destacar o que só o Bosque tem (a primeira tiny house do norte do RS, cachoeira privativa). Lembrete gentil, sem pressão.',
+   msg:'Oi, Luana! Vi que você conhece muita cabana por aí 😊 Aqui você ganha uma cachoeira só para vocês e a primeira tiny house do norte do RS. Ainda tem o dia 20 livre em dezembro. Quer que eu segure para você até amanhã?'}},
+ {id:6,nome:'Ana e Pedro',etapa:'reserva',origem:'Airbnb',resumo:'13 a 15/12 · caixinha romântica',insta:'@anaepedro',zap:'(11) 9 ••••-3390',quer:'Lua de mel',
+  hist:[['10/11','Reservou pelo Airbnb'],['10/11','Recebeu boas-vindas no WhatsApp']],
+  achou:{cidade:'São Paulo, SP',km:'cerca de 960 km · vêm de avião até Chapecó',sinais:['Recém-casados (fotos do casamento em novembro)'],seg:['Vem de longe','Data especial'],
+   como:'Mandar o caminho a partir do aeroporto de Chapecó e sugerir o passeio das pedras de ametista no segundo dia.',
+   msg:'Oi, Ana e Pedro! Parabéns pelo casamento 💚 Como vocês chegam por Chapecó, segue o caminho do aeroporto até aqui. E no segundo dia vale conhecer as pedras de ametista, a 30 minutos.'}},
+ {id:7,nome:'Fernanda L.',etapa:'reserva',origem:'Site',resumo:'20 a 21/12',insta:'@fe.lima',zap:'(55) 9 ••••-1187',quer:'Descanso',
+  hist:[['15/11','Pediu pelo site'],['15/11','Reservou direto']],
+  achou:{cidade:'Santa Maria, RS',km:'cerca de 300 km',sinais:['Viaja sozinha com frequência'],seg:['Descanso'],como:'Reforçar silêncio, livro, ofurô.',msg:'Oi, Fernanda! Deixamos a rede e o ofurô prontos para você chegar e desligar 🌿'}},
+ {id:8,nome:'Juliana R.',etapa:'hospedou',origem:'Airbnb',resumo:'Avaliou 5 estrelas',insta:'@jurodrigues',zap:'(54) 9 ••••-6620',quer:'Voltar no inverno',
+  hist:[['out','Hospedou-se 2 noites'],['out','Avaliou 5 estrelas no Airbnb']],
+  achou:{cidade:'Caxias do Sul, RS',km:'cerca de 330 km',sinais:['Postou 4 stories marcando o Bosque'],seg:['Já conhece'],como:'60 dias depois: convidar para o inverno, com a lareira.',msg:'Juliana, o inverno aqui é outro Bosque: lareira, ofurô fumegando e a mata no frio. Quer que eu te avise das datas de junho?'}}
+];
+let selC = 1;
+const pills = c => `<span class="pill">${c.origem}</span>` + (c.buscado ? c.achou.seg.map(s=>`<span class="pill seg">${s}</span>`).join('') : '');
+function renderKanban(){
+  $('#kanban').innerHTML = ETAPAS.map(([k,t])=>{
+    const cs = CONTATOS.filter(c=>c.etapa===k);
+    return `<div class="col" data-etapa="${k}"><h6>${t}<span>${cs.length}</span></h6>${cs.map(c=>`<div class="card${c.id===selC?' sel':''}${c.novo?' novo':''}" draggable="true" data-id="${c.id}"><b>${esc(c.nome)}</b><i>${esc(c.resumo)}</i><div class="o">${pills(c)}</div></div>`).join('')}</div>`;
+  }).join('');
+  $('#bd-contatos').textContent = CONTATOS.filter(c=>c.etapa==='novo').length;
+  CONTATOS.forEach(c=>c.novo=false);
+}
+function renderFicha(){
+  const c = CONTATOS.find(x=>x.id===selC); if(!c) return;
+  const a = c.achou;
+  $('#ficha').innerHTML = `<div class="nm">${esc(c.nome)}</div><div class="sub">${esc(c.insta)} · ${esc(c.zap)}</div>
+    <dl><dt>Veio de</dt><dd>${c.origem}</dd><dt>Quer</dt><dd>${esc(c.quer)}</dd><dt>Etapa</dt><dd>${ETAPAS.find(e=>e[0]===c.etapa)[1]}</dd></dl>
+    <h6>Histórico</h6><div class="hist">${c.hist.map(h=>`<div><span>${h[0]}</span><span>${esc(h[1])}</span></div>`).join('')}</div>
+    <div id="perfil">${c.buscado ? perfilHTML(c) : `<button class="buscar" id="buscar">Buscar informações públicas</button>`}</div>`;
+  const b = $('#buscar'); if(b) b.onclick = () => buscar(c);
+}
+function perfilHTML(c){
+  const a=c.achou;
+  return `<div class="achado"><h6>O que encontramos</h6><dl><dt>Mora em</dt><dd>${esc(a.cidade)}</dd><dt>Distância</dt><dd>${esc(a.km)}</dd></dl>
+    <ul style="margin-top:8px">${a.sinais.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+    <div class="o" style="display:flex;gap:4px;flex-wrap:wrap;margin-top:8px">${a.seg.map(s=>`<span class="pill seg">${s}</span>`).join('')}</div>
+    <h6>Como abordar</h6><div>${esc(a.como)}</div>
+    <h6>Mensagem sugerida pela IA</h6><div class="ia">${esc(a.msg)}</div>
+    <button class="enviar" data-enviar="${c.id}">Enviar no WhatsApp</button>
+    <div class="fonte-dado">Fontes: perfil público do Instagram, DDD do WhatsApp e o que a pessoa escreveu.</div></div>`;
+}
+function buscar(c){
+  const passos = ['Perfil público do Instagram','DDD do WhatsApp','O que a pessoa escreveu','Distância até o Bosque','IA monta a abordagem'];
+  $('#perfil').innerHTML = `<h6>Buscando…</h6><div class="etapas">${passos.map(p=>`<div>${p}</div>`).join('')}</div>`;
+  const ds = [...document.querySelectorAll('#perfil .etapas div')];
+  ds.forEach((d,i)=>setTimeout(()=>d.classList.add('feito'), 380*(i+1)));
+  setTimeout(()=>{ c.buscado=true; renderKanban(); renderFicha(); }, 380*passos.length+350);
+}
+$('#ficha').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-enviar]'); if(!b) return;
+  const c=CONTATOS.find(x=>x.id==b.dataset.enviar);
+  c.hist.push(['agora','IA enviou a mensagem no WhatsApp']);
+  if(c.etapa==='novo') c.etapa='valores';
+  toast(`Mensagem enviada para ${c.nome.split(' ')[0]} (exemplo)`); renderKanban(); renderFicha();
+});
+const kb = $('#kanban');
+kb.addEventListener('click',ev=>{const cd=ev.target.closest('.card'); if(!cd) return; selC=+cd.dataset.id; renderKanban(); renderFicha();});
+kb.addEventListener('dragstart',ev=>{const cd=ev.target.closest('.card'); if(cd) ev.dataTransfer.setData('text/plain',cd.dataset.id);});
+kb.addEventListener('dragover',ev=>{const col=ev.target.closest('.col'); if(col){ev.preventDefault(); document.querySelectorAll('.col').forEach(x=>x.classList.toggle('sobre',x===col));}});
+kb.addEventListener('dragleave',ev=>{if(!kb.contains(ev.relatedTarget)) document.querySelectorAll('.col').forEach(x=>x.classList.remove('sobre'));});
+kb.addEventListener('drop',ev=>{
+  const col=ev.target.closest('.col'); if(!col) return; ev.preventDefault();
+  const c=CONTATOS.find(x=>x.id==ev.dataTransfer.getData('text/plain')); if(!c) return;
+  if(c.etapa!==col.dataset.etapa){ c.etapa=col.dataset.etapa; c.hist.push(['agora','Movido para "'+ETAPAS.find(e=>e[0]===c.etapa)[1]+'"']); toast(`${c.nome} → ${ETAPAS.find(e=>e[0]===c.etapa)[1]}`); }
+  selC=c.id; renderKanban(); renderFicha();
+});
+
+/* reservas: calendário juntando Airbnb e reservas diretas */
+const RES = [
+ {ini:'2026-12-04',fim:'2026-12-06',nome:'Camila e Léo',orig:'Airbnb',valor:'R$ 1.180',obs:'Pediram café na cachoeira'},
+ {ini:'2026-12-08',fim:'2026-12-09',nome:'Manutenção do ofurô',orig:'Bloqueado'},
+ {ini:'2026-12-13',fim:'2026-12-15',nome:'Ana e Pedro',orig:'Airbnb',valor:'R$ 1.240',obs:'Lua de mel · caixinha romântica'},
+ {ini:'2026-12-20',fim:'2026-12-21',nome:'Fernanda L.',orig:'Direto',valor:'R$ 560',obs:'Pediu pelo site'},
+ {ini:'2026-12-24',fim:'2026-12-26',nome:'Gustavo e Lia',orig:'Airbnb',valor:'R$ 1.420',obs:'Natal'},
+ {ini:'2026-12-30',fim:'2027-01-02',nome:'Thiago e Duda',orig:'Direto',valor:'R$ 2.150',obs:'Réveillon · 3 noites'},
+ {ini:'2027-01-09',fim:'2027-01-11',nome:'Rafael T.',orig:'Direto',valor:'R$ 1.240',obs:'Aniversário da esposa (a confirmar)'},
+ {ini:'2027-01-16',fim:'2027-01-18',nome:'Bruna e Caio',orig:'Airbnb',valor:'R$ 1.180'},
+ {ini:'2027-01-23',fim:'2027-01-25',nome:'Patrícia M.',orig:'Airbnb',valor:'R$ 1.180'}
+];
+const COR = {Airbnb:'#FF5A5F',Direto:'var(--verde)',Bloqueado:'var(--pedra)'};
+const iso = d => d.toISOString().slice(0,10);
+const noite = (r,d) => d>=r.ini && d<r.fim;
+let calM = new Date(Date.UTC(2026,11,1)), calSel = null;
+const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function renderCal(){
+  const y=calM.getUTCFullYear(), m=calM.getUTCMonth(), n=new Date(Date.UTC(y,m+1,0)).getUTCDate(), off=new Date(Date.UTC(y,m,1)).getUTCDay();
+  $('#cal-mes').textContent = MESES[m][0].toUpperCase()+MESES[m].slice(1)+' de '+y;
+  let h = ['dom','seg','ter','qua','qui','sex','sáb'].map(s=>`<div class="sem">${s}</div>`).join('') + '<div class="dia vazio"></div>'.repeat(off);
+  let ocup=0;
+  for(let d=1; d<=n; d++){
+    const k=iso(new Date(Date.UTC(y,m,d))); const r=RES.find(x=>noite(x,k));
+    if(r && r.orig!=='Bloqueado') ocup++;
+    h += `<div class="dia${k===calSel?' sel':''}${k==='2026-11-28'?' hoje':''}" data-d="${k}"><span class="d">${d}</span>${r?`<span class="r" style="--c:${COR[r.orig]}">${esc(r.nome)}</span>`:''}</div>`;
+  }
+  $('#cal').innerHTML = h;
+  calM._ocup = Math.round(ocup/n*100);
+  renderDet();
+}
+function renderDet(){
+  const k=calSel, r=k&&RES.find(x=>noite(x,k));
+  const oc = `<div class="ocup"><b>${calM._ocup}%</b> das noites ocupadas neste mês</div>`;
+  if(!k){ $('#det').innerHTML = `<div class="nm">Toque num dia</div><div style="color:var(--mudo)">As reservas do Airbnb entram sozinhas pelo calendário dele. As diretas entram pelo CRM. Assim nunca acontece de vender a mesma noite duas vezes.</div>${oc}`; return; }
+  const dt = k.split('-').reverse().join('/');
+  if(r){ $('#det').innerHTML = `<div class="rotulo">${dt}</div><div class="nm">${esc(r.nome)}</div><dl><dt>Origem</dt><dd><span class="pill" style="border-color:${COR[r.orig]};color:${COR[r.orig]}">${r.orig}</span></dd><dt>Período</dt><dd>${r.ini.split('-').reverse().join('/')} a ${r.fim.split('-').reverse().join('/')}</dd>${r.valor?`<dt>Valor</dt><dd>${r.valor}</dd>`:''}${r.obs?`<dt>Nota</dt><dd>${esc(r.obs)}</dd>`:''}</dl>${r.orig!=='Bloqueado'?`<button class="btn" data-msg="1">Ver mensagens automáticas</button>`:''}${oc}`; return; }
+  const int = CONTATOS.filter(c=>c.etapa==='novo'||c.etapa==='valores').slice(0,3);
+  $('#det').innerHTML = `<div class="rotulo">${dt}</div><div class="nm">Noite livre</div><div style="color:var(--mudo)">${int.length} pessoas pediram valores e ainda não reservaram:</div><ul style="padding-left:16px;margin:8px 0">${int.map(c=>`<li>${esc(c.nome)}</li>`).join('')}</ul><button class="btn" data-avisar="${k}">Avisar que a data está livre</button>${oc}`;
+}
+$('#cal').addEventListener('click',ev=>{const d=ev.target.closest('.dia[data-d]'); if(!d) return; calSel=d.dataset.d; renderCal();});
+$('#det').addEventListener('click',ev=>{
+  if(ev.target.closest('[data-avisar]')) toast('A IA mandou a data livre para os interessados (exemplo)');
+  if(ev.target.closest('[data-msg]')) abrirAba('conversas');
+});
+$('#cal-ant').onclick=()=>{calM=new Date(Date.UTC(calM.getUTCFullYear(),calM.getUTCMonth()-1,1)); calSel=null; renderCal();};
+$('#cal-prox').onclick=()=>{calM=new Date(Date.UTC(calM.getUTCFullYear(),calM.getUTCMonth()+1,1)); calSel=null; renderCal();};
+
+/* painel */
+function renderPainel(){
+  const org = ['Instagram','Site','WhatsApp','Airbnb'].map(o=>[o,{Instagram:26,Site:11,WhatsApp:7,Airbnb:4}[o]]);
+  const mx = Math.max(...org.map(o=>o[1]));
+  const at = CONTATOS.filter(c=>c.etapa==='novo'||c.id===5);
+  $('#aba-painel').innerHTML = `<div class="kpis">
+    <div class="kpi"><small>Novos contatos em novembro</small><b>48</b><i>+18 que outubro</i></div>
+    <div class="kpi"><small>Reservas em dezembro</small><b>5</b><i>2 diretas, sem taxa</i></div>
+    <div class="kpi"><small>Noites ocupadas em dezembro</small><b>29%</b><i>meta: 50%</i></div>
+    <div class="kpi"><small>Tempo para responder</small><b>2 min</b><i>antes: 5 horas</i></div></div>
+    <div class="grade2">
+      <div class="cartao"><h6>De onde vêm os contatos</h6><div class="barras">${org.map(o=>`<div><span>${o[0]}</span><span class="b"><i style="width:${o[1]/mx*100}%"></i></span><em>${o[1]}</em></div>`).join('')}</div></div>
+      <div class="cartao"><h6>Do contato à reserva · novembro</h6><div class="funil"><div style="width:100%"><span>Entraram em contato</span><b>48</b></div><div style="width:72%"><span>Pediram valores</span><b>21</b></div><div style="width:44%"><span>Reservaram</span><b>9</b></div></div></div>
+      <div class="cartao"><h6>Precisa de atenção</h6><div class="lista-at">${at.map(c=>`<div data-ir="${c.id}"><b>${esc(c.nome)}</b><span>${esc(c.resumo)}</span></div>`).join('')}</div></div>
+      <div class="cartao"><h6>Próximas chegadas</h6><div class="lista-at">${RES.filter(r=>r.orig!=='Bloqueado').slice(0,4).map(r=>`<div data-dia="${r.ini}"><b>${esc(r.nome)}</b><span>${r.ini.split('-').reverse().slice(0,2).join('/')} · ${r.orig}</span></div>`).join('')}</div></div>
+    </div>`;
+}
+$('#aba-painel').addEventListener('click',ev=>{
+  const a=ev.target.closest('[data-ir]'); if(a){selC=+a.dataset.ir; abrirAba('contatos'); return;}
+  const d=ev.target.closest('[data-dia]'); if(d){calSel=d.dataset.dia; const p=calSel.split('-'); calM=new Date(Date.UTC(+p[0],+p[1]-1,1)); abrirAba('reservas');}
+});
+
+/* conversas */
+const CONVS = [
+ {nome:'Marina Souza',canal:'Instagram',cor:'#C13584',ini:'MS',msgs:[['t','Hoje 10:02'],['ela','BOSQUE 😍 (comentário no post)'],['nos','Oi, Marina! Que bom que você gostou do Bosque 🌲 As datas livres de dezembro são 6, 13 e 20. A diária para o casal é a partir de R$ X, com ofurô, fogueira e cinema ao ar livre.',1],['nos','Quer que eu veja uma dessas datas para você?',1],['ela','Quero o dia 13!'],['nos','Perfeito! Vou passar para o Augusto confirmar com você 💚',1]]},
+ {nome:'Carla M.',canal:'WhatsApp',cor:'#25D366',ini:'CM',msgs:[['t','Hoje 09:41'],['ela','Oi! Vocês aceitam pet?'],['nos','Oi, Carla! Que bom ter você por aqui 🌿 Vou confirmar com os donos e já te respondo.',1]]},
+ {nome:'Rafael T.',canal:'WhatsApp',cor:'#25D366',ini:'RT',msgs:[['t','Segunda'],['ela','(formulário do site) 2 noites · aniversário'],['nos','Oi, Rafael! Aqui é do Bosque Shalom 🌲 Para o aniversário, temos a caixinha romântica. As datas livres de janeiro são 9, 23 e 30.',1],['t','Terça'],['ela','Como é a decoração?'],['nos','Flores, espumante, velas e a mesa posta perto do fogo. Te mando umas fotos!']]},
+ {nome:'Ana e Pedro',canal:'WhatsApp',cor:'#25D366',ini:'AP',msgs:[['t','10/12 · 3 dias antes'],['nos','Oi, Ana! Aqui é o Bosque Shalom 🌿 Falta pouco para a estadia de vocês. Segue o caminho, o horário do check-in e o que levar.',1],['t','13/12 · no dia'],['nos','Hoje é o dia! Já está tudo pronto: ofurô, lareira e a rede esperando por vocês 🌲',1],['ela','Que lindo, chegamos às 16h!']]}
+];
+let selConv = 0;
+function renderConvs(){
+  $('#convs').innerHTML = CONVS.map((c,i)=>`<div class="conv${i===selConv?' on':''}" data-i="${i}"><div class="ic" style="--c:${c.cor}">${c.ini}</div><div><b>${esc(c.nome)}</b><span>${c.canal} · ${esc(c.msgs[c.msgs.length-1][1])}</span></div></div>`).join('');
+  $('#thread').innerHTML = CONVS[selConv].msgs.map(m=> m[0]==='t' ? `<div class="t">${m[1]}</div>` : `<div class="msg ${m[0]}">${m[2]?'<span class="ia-tag">automática</span>':''}${esc(m[1])}</div>`).join('');
+}
+$('#convs').addEventListener('click',ev=>{const c=ev.target.closest('.conv'); if(!c) return; selConv=+c.dataset.i; renderConvs();});
+
+/* abas */
+const TIT = {painel:'Painel',contatos:'Contatos do Bosque',reservas:'Reservas e calendário',conversas:'Conversas'};
+function abrirAba(k){
+  document.querySelectorAll('#app [data-aba]').forEach(el=>el.classList.toggle('on',el.dataset.aba===k));
+  $('#app-tit').textContent = TIT[k];
+  if(k==='painel') renderPainel();
+  if(k==='contatos'){ renderKanban(); renderFicha(); }
+  if(k==='reservas') renderCal();
+  if(k==='conversas') renderConvs();
+}
+document.querySelectorAll('.app-lado button').forEach(b=>b.onclick=()=>abrirAba(b.dataset.aba));
+if(prm.has('buscado')) CONTATOS[0].buscado=true;
+renderPainel(); renderKanban(); renderFicha(); renderCal(); renderConvs();
+if(prm.get('aba')){ abrirAba(prm.get('aba')); if(prm.has('so')){ const ap=$('#app'); [...document.body.children].forEach(x=>x.style.display='none'); document.body.prepend(ap); ap.style.margin='20px'; } }
+
+/* pedido feito no site de exemplo entra no CRM */
+const KM = {'frederico westphalen':['cerca de 5 km',5],'ametista do sul':['cerca de 30 km',30],'chapecó':['cerca de 110 km',110],'chapeco':['cerca de 110 km',110],'passo fundo':['cerca de 180 km',180],'erechim':['cerca de 150 km',150],'santa maria':['cerca de 300 km',300],'caxias do sul':['cerca de 330 km',330],'porto alegre':['cerca de 420 km',420],'florianópolis':['cerca de 520 km',520],'curitiba':['cerca de 560 km',560],'são paulo':['cerca de 960 km',960],'sao paulo':['cerca de 960 km',960]};
+addEventListener('message',ev=>{
+  const m=ev.data; if(!m||m.tipo!=='lead-bosque') return;
+  const d=m.dados, cid=(d.cidade||'').trim(), k=KM[cid.toLowerCase()];
+  const seg=[]; if(k) seg.push(k[1]<=80?'Mora na região':k[1]>=250?'Vem de longe':'Fim de semana');
+  if(/anivers|lua|pedido/i.test(d.ocasiao||'')) seg.push('Data especial');
+  seg.push('Primeira vez em tiny house');
+  const nome=(d.nome||'Novo contato').trim(), pn=nome.split(' ')[0];
+  const c={id:Date.now(),nome,etapa:'novo',origem:'Site',resumo:(d.ocasiao||'')+' · '+(d.noites||''),insta:d.insta||'sem Instagram',zap:d.zap||'',quer:(d.noites||'')+', '+(d.quando||'').toLowerCase(),novo:true,
+    hist:[['agora','Preencheu o formulário do site'],['agora','Recebeu as datas livres no WhatsApp']],
+    achou:{cidade:cid||'não informou',km:k?k[0]:'a calcular pelo DDD',sinais:[d.duvida?'Perguntou: "'+d.duvida+'"':'Não deixou dúvida no formulário','Ocasião: '+(d.ocasiao||'—')],seg,
+      como: k&&k[1]<=80 ? 'Mora perto: oferecer uma noite no meio da semana, sem pegar estrada.' : k&&k[1]>=250 ? 'Vem de longe: sugerir 2 noites e o guia da Rota para valer a viagem.' : 'Explicar como é a tiny house e mandar fotos da noite.',
+      msg:`Oi, ${pn}! Aqui é do Bosque Shalom 🌲 Recebemos seu pedido${cid?' de '+cid:''}. ${k&&k[1]>=250?'Como é uma viagem longa, indicamos 2 noites para aproveitar sem pressa.':k&&k[1]<=80?'Vocês estão pertinho: dá até para vir numa quarta e voltar na quinta.':'Te mando as datas livres e umas fotos de como fica à noite.'} Posso separar uma data para você?`}};
+  CONTATOS.unshift(c); selC=c.id; abrirAba('contatos');
+  toast(`Novo contato do site: ${nome}. Veja na etapa 5.`);
+});
+
+/* ---------- desenho das automações (n8n) ---------- */
+const NOS = [
+ {id:'t1',x:20,y:40,t:'Comentário no Instagram',s:'"comente BOSQUE"',ic:'ig',d:'Quando alguém comenta a palavra num post, o n8n fica sabendo na hora.'},
+ {id:'t2',x:20,y:130,t:'Formulário do site',s:'pedido de datas',ic:'site',d:'Cada formulário preenchido no site dispara o fluxo, com nome, cidade e ocasião.'},
+ {id:'t3',x:20,y:220,t:'Mensagem no WhatsApp',s:'pergunta nova',ic:'zap',d:'Uma mensagem nova no WhatsApp do Bosque também entra no mesmo caminho.'},
+ {id:'t4',x:20,y:310,t:'Calendário do Airbnb',s:'reservas e datas',ic:'cal',d:'O n8n lê o calendário do Airbnb e sabe quem chega, quem está e quem saiu.'},
+ {id:'t5',x:20,y:400,t:'Pasta do Google Drive',s:'post aprovado',ic:'drive',d:'Quando um post pronto e aprovado entra na pasta, ele vai para a fila de postagem.'},
+ {id:'m1',x:290,y:130,t:'Buscar informações',s:'perfil público, cidade',ic:'lupa',d:'Junta o perfil público do Instagram, a cidade, o DDD e o que a pessoa escreveu. Calcula a distância até o Bosque.'},
+ {id:'m2',x:290,y:310,t:'Hóspede do dia',s:'antes, durante, depois',ic:'casa',d:'Vê em que momento cada hóspede está: 3 dias antes, no dia, na manhã seguinte, depois de sair.'},
+ {id:'m3',x:290,y:400,t:'Esperar o horário',s:'dia e hora marcados',ic:'relogio',d:'Segura o post até o dia e a hora certos de publicar.'},
+ {id:'m4',x:560,y:130,t:'IA escreve (Claude)',s:'no tom do Bosque',ic:'ia',d:'A IA lê o que foi encontrado e escreve a resposta certa para aquela pessoa, no jeito calmo e caloroso do Bosque.'},
+ {id:'m5',x:560,y:310,t:'Mensagem do momento',s:'boas-vindas, bom dia…',ic:'ia',d:'Escolhe a mensagem certa para aquele momento da estadia e coloca o nome e o horário do hóspede.'},
+ {id:'o1',x:830,y:20,t:'Direct do Instagram',s:'resposta na hora',ic:'ig',d:'A resposta chega no direct de quem comentou, em segundos.'},
+ {id:'o2',x:830,y:115,t:'WhatsApp',s:'datas, valores, avisos',ic:'zap',d:'Mensagens para interessados e hóspedes saem pelo WhatsApp oficial do Bosque.'},
+ {id:'o3',x:830,y:210,t:'CRM do Bosque',s:'contato salvo',ic:'crm',d:'Cada pessoa fica registrada com origem, interesse, etapa e histórico.'},
+ {id:'o4',x:830,y:305,t:'Aviso para os donos',s:'resumo no WhatsApp',ic:'sino',d:'Os donos recebem um aviso quando alguém quer reservar e um resumo todo dia.'},
+ {id:'o5',x:830,y:400,t:'Publicar no Instagram',s:'post no horário',ic:'ig',d:'O post é publicado sozinho no perfil do Bosque.'}
+];
+const LIG = [['t1','m1'],['t2','m1'],['t3','m1'],['m1','m4'],['m4','o1'],['m4','o2'],['m1','o3'],['o3','o4'],['t4','m2'],['m2','m5'],['m5','o2'],['m2','o3'],['t5','m3'],['m3','o5']];
+const IC = {
+ ig:'<rect x="-9" y="-9" width="18" height="18" rx="5"/><circle r="4.2"/><circle cx="5" cy="-5" r=".9" fill="currentColor"/>',
+ site:'<rect x="-10" y="-8" width="20" height="16" rx="2"/><path d="M-10-3h20"/>',
+ zap:'<path d="M-7 8l1.4-4.2A8 8 0 1 1-3 7z"/>',
+ cal:'<rect x="-9" y="-7" width="18" height="16" rx="2"/><path d="M-9-2h18M-4-10v5M4-10v5"/>',
+ drive:'<path d="M-3-9h6l7 12-3 5H-7l-3-5z"/><path d="M-10 3h20"/>',
+ lupa:'<circle cx="-2" cy="-2" r="6"/><path d="M3 3l6 6"/>',
+ casa:'<path d="M-9 0l9-8 9 8v9H-9z"/><path d="M-3 9V3h6v6"/>',
+ relogio:'<circle r="9"/><path d="M0-5v5l4 3"/>',
+ ia:'<path d="M0-9l2.5 6.5L9 0l-6.5 2.5L0 9l-2.5-6.5L-9 0l6.5-2.5z"/>',
+ crm:'<circle cx="0" cy="-3" r="4"/><path d="M-8 9c1-5 4-7 8-7s7 2 8 7"/>',
+ sino:'<path d="M-7 5h14l-2-3V-2a5 5 0 0 0-10 0v4z"/><path d="M-2 8a2 2 0 0 0 4 0"/>'
+};
+const COR_IC = {t:'var(--verde)',m:'var(--marrom)',o:'var(--verde)'};
+const W=210,H=62;
+function desenharN8n(){
+  const no = id => NOS.find(n=>n.id===id);
+  const cam = ([a,b]) => { const A=no(a),B=no(b),x1=A.x+W,y1=A.y+H/2,x2=B.x,y2=B.y+H/2,mx=(x1+x2)/2; return `M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`; };
+  const cols = [[20,'Quando acontece'],[290,'O n8n prepara'],[560,'A IA escreve'],[830,'Sai para']];
+  $('#n8n').innerHTML = cols.map(c=>`<text class="col-t" x="${c[0]}" y="12">${c[1]}</text>`).join('')
+    + LIG.map(l=>`<path class="l" d="${cam(l)}"/><path class="a" d="${cam(l)}"/>`).join('')
+    + NOS.map(n=>`<g class="no" data-id="${n.id}" transform="translate(${n.x},${n.y})"><rect class="c" width="${W}" height="${H}" rx="14"/>
+      <circle cx="31" cy="${H/2}" r="19" fill="${COR_IC[n.id[0]]}"/>
+      <g transform="translate(31,${H/2})" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="color:#fff">${IC[n.ic]}</g>
+      <text x="60" y="27">${n.t}</text><text class="s" x="60" y="45">${n.s}</text></g>`).join('');
+}
+desenharN8n();
+$('#n8n').addEventListener('click',ev=>{
+  const g=ev.target.closest('.no'); if(!g) return;
+  document.querySelectorAll('#n8n .no').forEach(x=>x.classList.toggle('on',x===g));
+  const n=NOS.find(x=>x.id===g.dataset.id);
+  $('#n8n-cx').innerHTML = `<b>${n.t}</b><span>${n.d}</span>`;
+});
+
+/* ---------- movimento ---------- */
+document.querySelectorAll('.anima').forEach(h=>{
+  let i=0;
+  const partir = node => {
+    [...node.childNodes].forEach(n=>{
+      if(n.nodeType===3){
+        const frag=document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(w=>{
+          if(!w) return;
+          if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(w));return}
+          const s=document.createElement('span');s.className='palavra';s.style.setProperty('--i',i++);s.textContent=w;frag.appendChild(s);
+        });
+        n.replaceWith(frag);
+      } else if(n.nodeType===1) partir(n);
+    });
+  };
+  partir(h);
+});
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)} }),{rootMargin:'0px 0px -8% 0px'});
+function observar(sel){document.querySelectorAll(sel).forEach(el=>io.observe(el))}
+observar('.anima, .surge');
+renderReels('todos');
+if(prm.get('abrir')==='todas') document.querySelectorAll('details.fase').forEach(d=>d.open=true);
+
+const vio = new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting){v.play().catch(()=>{})} else v.pause(); }),{threshold:.4});
+document.querySelectorAll('video[data-auto]').forEach(v=>vio.observe(v));
+
+addEventListener('scroll',()=>$('#topo').classList.toggle('rolou',scrollY>20),{passive:true});
+</script>
+</body>
+</html>
