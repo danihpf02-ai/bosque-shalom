@@ -128,6 +128,14 @@ footer{margin-top:40px;color:var(--muted);font-size:12.5px}
     <div style="--c:var(--noite)"><b>Depois das 19h45</b>Fogo (A1, A8), brinde e ofurô (A8, A2), cinema (A2, A6), sobras para a montagem (A7).</div>
   </div>
   <div id="listaAgora"></div>
+  <h2 style="--c:var(--tarde)">Dentro da cabana<span class="hora">D1 a D7</span></h2>
+  <p class="lead">Takes da parte de dentro. Antes de gravar: cama arrumada, cortinas abertas, louça guardada, nenhuma mala ou sacola à vista. De dia, deixe as luzes de dentro apagadas para a mata no vidro não estourar. De noite, acenda só as luzes quentes. Use o modo 0,5 do celular quando o espaço ficar apertado.</p>
+  <div class="ordem">
+    <div style="--c:var(--tarde)"><b>16h às 18h (luz de dia)</b>Cortina abrindo (D1), tour (D2), chegada (D3), detalhes (D4) e o tripé de dia do quarto (D6).</div>
+    <div style="--c:var(--noite)"><b>Depois das 19h45</b>Quarto à noite (D5) e o tripé de noite do quarto, no mesmo lugar (D6).</div>
+    <div style="--c:var(--entardecer)"><b>Só se chover</b>E se chover? (D7). Guarde para um dia nublado ou de chuva.</div>
+  </div>
+  <div id="listaDentro"></div>
 </section>
 
 <section id="cenas" hidden>
@@ -283,6 +291,29 @@ const AGORA = [
   cenas:[[3,'Mão colocando lenha no fogão a lenha ou na lareira, close.','Tem lugar que pede'],[3,'Chaleira chiando, vapor subindo.','calma,'],[3,'Café sendo passado ou cuia sendo enchida.','fogo baixo'],[3,'Caneca fumegando na janela, com a mata atrás.','e nada para fazer.']],
   dica:'Se não tiver fogão a lenha, fazer igual na fogueira de fora.'},
 ];
+const DENTRO = [
+ {id:'D1',t:'Abri a cortina e olha o que tinha do outro lado',quando:'16h às 18h',total:8,ref:'DgILZuZzsqt',rv:'POV calmo',
+  cenas:[[3,'Celular parado dentro do quarto, de frente para a cortina branca fechada do vidro grande. Uma mão entra e abre a cortina de uma vez.','Abri a cortina e…'],[5,'A mata enche a tela pelo vidro. A câmera anda devagar até quase encostar no vidro.','…olha o que tinha do outro lado.']],
+  dica:'É o melhor gancho de dentro. Fazer 3 vezes, uma em câmera lenta. Luz de dentro apagada.'},
+ {id:'D2',t:'Tudo isso cabe numa tiny house no meio do mato',quando:'16h às 18h, todas as luzes acesas',total:15,ref:'DKGJWDJvVEH',rv:'10 mil views',
+  cenas:[[3,'Um plano só, sem corte. A porta de vidro abre e a câmera entra.','Tudo isso cabe numa tiny house'],[2,'Sofá, TV e as plantas penduradas no móvel.',''],[2,'Mesa posta para dois com a luz redonda acesa.',''],[2,'Cozinha: chaleira, cooktop, micro-ondas.',''],[2,'Banheiro: espelho redondo aceso e o box.',''],[4,'Quarto: cama arrumada e a mata no vidro. A câmera para aqui.','no meio do mato.']],
+  dica:'Andar bem devagar, celular na altura do peito, modo 0,5. Treinar o caminho uma vez antes de gravar. Fazer 3 vezes.'},
+ {id:'D3',t:'POV: a diária começou',quando:'16h às 18h',total:12,ref:'DgILZuZzsqt',rv:'POV calmo',
+  cenas:[[3,'Visão de quem chega: a mão abre a porta de vidro.','POV: a diária começou'],[3,'Mala de rodinha entrando e ficando no chão. Só aparecem a mão e os pés.',''],[3,'Cama com as toalhas dobradas em forma de bicho e o roupão em cima.',''],[3,'A mão abre a cortina e a mata aparece.','']],
+  dica:'Tudo na altura dos olhos, como se fosse quem está chegando. Ninguém aparece de rosto.'},
+ {id:'D4',t:'Os detalhes que fazem ninguém querer ir embora',quando:'16h às 18h',total:15,ref:'DUd9cBPEeA6',rv:'estética de feed',
+  cenas:[[3,'Close: a mão acende o espelho redondo do banheiro.','Os detalhes'],[3,'Água caindo na chaleira e o cooktop ligando.','que fazem'],[3,'A mão passa no lençol e ajeita o travesseiro.','ninguém querer'],[3,'Dedo acende a luz redonda azul da mesa.','ir embora.'],[3,'Cortina balançando com a mata atrás.','']],
+  dica:'Gravar o som de cada coisa (clique, água, tecido). Música baixa por cima. Cada close com uns 8 s para escolher na edição.'},
+ {id:'D5',t:'Dormir com a mata do lado de fora do vidro',quando:'depois das 19h45',total:12,ref:'DWo-rIpChRm',rv:'497 mil views',
+  cenas:[[4,'Celular parado no pé da cama. Só as luzes quentes acesas, a mata escura no vidro.','Dormir com a mata inteira'],[4,'Uma mão fecha a cortina devagar, de dentro.','do lado de fora do vidro.'],[4,'Mesa posta com duas taças de vinho e a luz redonda acesa, a porta de vidro escura atrás.','']],
+  dica:'Plano parado, nada de câmera andando. Se der, deixe a porta entreaberta para gravar o som do mato.'},
+ {id:'D6',t:'De dia o quarto é assim... e de noite',quando:'tripé às 17h e de novo às 20h',total:10,ref:'DCxeHx8uI-g',rv:'formato dia e noite',
+  cenas:[[4,'Tripé no canto do quarto pegando a cama e o vidro com a mata de dia.','De dia é assim…'],[1,'Corte seco ou a mão passando na frente da lente.',''],[5,'Mesmo lugar à noite, com as luzes quentes acesas e a mata escura.','…e de noite']],
+  dica:'Marque o lugar do tripé com uma fita no chão. A cama tem que estar igual nas duas tomadas.'},
+ {id:'D7',t:'E se chover?',quando:'só em dia nublado ou de chuva',total:12,ref:'DgILZuZzsqt',rv:'responde dúvida de quem vai reservar',
+  cenas:[[3,'Pingos no vidro grande com a mata molhada atrás.','E se chover?'],[3,'Manta no sofá e um filme passando na TV.','Filme no sofá,'],[3,'Chaleira com vapor e uma caneca na mesa.','chá quente'],[3,'Cama com a mata molhada no vidro.','e a mata de vista.']],
+  dica:'Guardar para quando chover. Responde a dúvida que trava a reserva.'},
+];
 const LS='bosque-roteiro-feitas';
 let feitas={};try{feitas=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
 const salvar=()=>{try{localStorage.setItem(LS,JSON.stringify(feitas))}catch(e){}};
@@ -312,6 +343,7 @@ function agoraHTML(a){
 }
 function render(){
   document.getElementById('listaAgora').innerHTML=AGORA.map(agoraHTML).join('');
+  document.getElementById('listaDentro').innerHTML=DENTRO.map(agoraHTML).join('');
   const hoje=CENAS.filter(c=>c.p!=='manha');
   document.getElementById('lista').innerHTML=['tarde','entardecer','noite'].map(k=>periodoHTML(k,hoje.filter(c=>c.p===k))).join('');
   document.getElementById('listaManha').innerHTML=periodoHTML('manha',CENAS.filter(c=>c.p==='manha'));
