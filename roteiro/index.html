@@ -1,0 +1,277 @@
+<title>Gravação Bosque Shalom</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: caderno de campo para o celular. Uma coluna, barra de abas presa no topo, cada cena é um cartão com foto do lugar, como gravar e o vídeo de referência ao lado. */
+:root{
+  --bg:#f3efe4; --paper:#fbf9f3; --ink:#2b2a24; --muted:#6c6858; --line:#ddd6c4;
+  --moss:#5d6b3c; --bark:#7a5a3c; --stone:#8b8a80; --done:#c9c2ad;
+  --tarde:#b78a3a; --entardecer:#b5603a; --noite:#3d4a6b; --manha:#6f8a5a;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#191a16; --paper:#22231e; --ink:#ece8dc; --muted:#a8a491; --line:#38392f;
+  --moss:#a3b373; --bark:#c99a70; --stone:#9a998d; --done:#4a4a3e;
+  --tarde:#d8aa55; --entardecer:#e08a62; --noite:#8ea0cf; --manha:#9ab886; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#191a16; --paper:#22231e; --ink:#ece8dc; --muted:#a8a491; --line:#38392f;
+  --moss:#a3b373; --bark:#c99a70; --stone:#9a998d; --done:#4a4a3e;
+  --tarde:#d8aa55; --entardecer:#e08a62; --noite:#8ea0cf; --manha:#9ab886; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+header h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,7vw,48px);line-height:1.05;margin:6px 0 8px;text-wrap:balance}
+header h1 em{color:var(--moss)}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin:18px 0 8px;padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav button{font:inherit;font-size:13px;font-weight:500;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 13px;white-space:nowrap;cursor:pointer}
+nav button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav button:focus-visible,.check:focus-visible,summary:focus-visible{outline:2px solid var(--moss);outline-offset:2px}
+.prog{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);margin:10px 0 4px}
+.bar{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--moss);width:0;transition:width .3s}
+h2{font-family:var(--display);font-weight:400;font-size:28px;margin:30px 0 4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 .hora{font-family:var(--body);font-size:13px;font-weight:600;color:var(--c);letter-spacing:.02em}
+.periodo{border-left:3px solid var(--c);padding-left:14px;margin-top:8px}
+.periodo>p{color:var(--muted);margin:0 0 14px;max-width:65ch}
+.cena{background:var(--paper);border:1px solid var(--line);border-radius:10px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:12px;margin-bottom:12px}
+.cena.feita{opacity:.55}.cena.feita h3{text-decoration:line-through;text-decoration-color:var(--done)}
+.cena img{width:120px;height:150px;object-fit:cover;border-radius:6px;display:block;background:var(--line)}
+.cena .sem{width:120px;height:150px;border-radius:6px;border:1px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:12px;text-align:center;padding:8px}
+.topo{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.cena h3{font-size:16px;font-weight:600;margin:0;line-height:1.3}
+.id{font-family:var(--body);font-size:11px;font-weight:600;color:var(--c);letter-spacing:.06em;margin-right:6px}
+.check{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--paper)}
+.feita .check{background:var(--moss);border-color:var(--moss)}
+.check svg{width:16px;height:16px}
+.cena dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;margin:8px 0 0;font-size:13.5px}
+.cena dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.cena dd{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted)}
+.tag.v{color:var(--bark);border-color:var(--bark)}
+.aviso{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.aviso h3{margin:0 0 6px;font-size:15px}
+.aviso ul{margin:0;padding-left:18px}.aviso li{margin:3px 0}
+.video{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:18px}
+.video h3{font-family:var(--display);font-weight:400;font-size:24px;margin:2px 0 6px;line-height:1.15;text-wrap:balance}
+.gancho{font-family:var(--display);font-style:italic;font-size:18px;border-left:3px solid var(--bark);padding-left:10px;margin:8px 0}
+.video ol{margin:8px 0 0;padding-left:20px;font-size:14px}.video li{margin:4px 0}
+.video li b{color:var(--moss);font-weight:600}
+.ref{display:flex;flex-direction:column;gap:6px}
+.ref video{width:100%;aspect-ratio:9/16;max-width:100%;border-radius:8px;background:#000;object-fit:cover}
+.ref small{color:var(--muted);font-size:12px;line-height:1.35}
+.ref a{color:var(--bark)}
+.meta{font-size:12.5px;color:var(--muted);margin:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.car{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.car h3{font-family:var(--display);font-weight:400;font-size:21px;margin:0 0 6px;line-height:1.2}
+.slides{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin:8px 0}
+.slide{flex:none;width:86px;aspect-ratio:4/5;border-radius:5px;background:var(--bg);border:1px solid var(--line);font-size:10.5px;padding:6px;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.25;position:relative;overflow:hidden}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.slide span{position:relative;font-weight:600;color:var(--ink)}
+.slide.capa{border-color:var(--bark)}
+.car p{font-size:13.5px;margin:6px 0}
+.car .fazer{font-size:13px;color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:12.5px}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  .video{grid-template-columns:minmax(0,1fr)}
+  .ref{flex-direction:row;align-items:flex-start;gap:10px}
+  .ref video{width:150px;flex:none}
+  .cena{grid-template-columns:88px minmax(0,1fr);gap:10px}
+  .cena img,.cena .sem{width:88px;height:118px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Bosque Shalom · Tiny House · domingo 29/11</div>
+  <h1>O que gravar hoje, <em>da tarde até a noite</em></h1>
+  <p class="lead">Lista de cenas por horário, os vídeos que saem delas com a referência ao lado, e os carrosséis. Marque cada cena gravada no círculo: fica salvo neste celular.</p>
+</header>
+
+<nav id="abas">
+  <button data-aba="cenas" aria-pressed="true">Cenas de hoje</button>
+  <button data-aba="videos" aria-pressed="false">Vídeos (roteiros)</button>
+  <button data-aba="carrosseis" aria-pressed="false">Carrosséis</button>
+  <button data-aba="manha" aria-pressed="false">Manhã (outro dia)</button>
+  <button data-aba="antes" aria-pressed="false">Antes de gravar</button>
+</nav>
+
+<section id="cenas">
+  <div class="prog"><span id="progtxt">0 de 0 cenas</span><div class="bar"><i id="progbar"></i></div></div>
+  <div id="lista"></div>
+</section>
+
+<section id="videos" hidden>
+  <p class="lead" style="margin-top:14px">Cada vídeo usa as cenas da lista (os códigos em verde). A referência é um vídeo real do nicho que deu certo; o número de visualizações é o dele.</p>
+  <div id="listaVideos" style="margin-top:16px"></div>
+</section>
+
+<section id="carrosseis" hidden>
+  <p class="lead" style="margin-top:14px">Nesse nicho carrossel não viraliza como reel (o maior que achamos tem 6,3 mil curtidas, contra milhões nos reels), então ele serve para salvar, compartilhar e tirar dúvida. As fotos saem das mesmas cenas: em cada cena, tire também 3 a 5 fotos na vertical (4:5) e 1 na horizontal.</p>
+  <div class="grid2" id="listaCar" style="margin-top:16px"></div>
+</section>
+
+<section id="manha" hidden>
+  <div id="listaManha"></div>
+</section>
+
+<section id="antes" hidden>
+  <div class="aviso"><h3>Antes das 16h</h3><ul>
+    <li>Tirar os carros e qualquer pessoa do fundo. Conferir cada enquadramento antes de gravar: lixeira, mangueira, fio, sacola e chinelo também saem.</li>
+    <li>Ligar o ofurô agora, para estar quente e com vapor no entardecer.</li>
+    <li>Separar: lenha seca, fósforo grande, 2 taças, vinho ou espumante, tábua de frios, marshmallow, 2 mantas, 2 roupões, pipoca, caneca, chimarrão, pétalas, lanterna.</li>
+    <li>Testar o projetor e o varal de luzes, e deixar tudo pronto para ligar na hora certa (o momento em que as luzes acendem é uma cena).</li>
+    <li>Cama arrumada, cortinas abertas, toalhas dobradas, luzes internas todas funcionando.</li>
+  </ul></div>
+  <div class="aviso"><h3>Como gravar no celular</h3><ul>
+    <li>Tudo na vertical, 4K. Usar 30 quadros por segundo no normal e 60 ou 120 nas cenas de câmera lenta (água, fogo, brinde, cabelo).</li>
+    <li>Cada cena com pelo menos 10 segundos parados no começo e no fim, mesmo que o vídeo final use 2.</li>
+    <li>Travar foco e luz (segurar o dedo na tela) antes de começar. À noite, apoiar o celular e não mexer.</li>
+    <li>Movimento sempre lento e numa direção só. Melhor 3 tomadas limpas do que 10 tremidas.</li>
+    <li>Limpar a lente antes de cada bloco.</li>
+    <li>Gravar 30 segundos só de som em cada lugar (pássaros, água da sanga, cachoeira, fogo estalando, borbulha do ofurô). Celular parado, ninguém falando.</li>
+    <li>Quem aparecer: roupa lisa em tons de terra, branco ou preto. Sem logo grande.</li>
+  </ul></div>
+  <div class="aviso"><h3>Luz de hoje em Frederico Westphalen (aproximada)</h3><ul>
+    <li>16h às 18h: luz ainda forte. Melhor dentro da mata, na sanga e dentro da casa.</li>
+    <li>18h15 às 19h15: luz dourada. Rosto, brinde, balanço, ofurô com contraluz.</li>
+    <li>O sol se põe perto das 19h15. Até umas 19h45 o céu fica azul: é a melhor hora para a casa com as luzes acesas.</li>
+    <li>Depois das 19h45: noite. Fogueira, cinema, ofurô colorido, Buda iluminado.</li>
+    <li>Dentro do bosque escurece uns 30 minutos antes do que no aberto.</li>
+  </ul></div>
+  <div class="aviso"><h3>Material bruto</h3><ul>
+    <li>No Drive, pasta Bosque Shalom › bruto: fotos do Airbnb e do Canva já estão lá. O vídeo IMG_6936 ainda está solto na pasta Bosque Shalom: é só arrastar para dentro de bruto.</li>
+    <li>Depois de gravar, subir tudo em bruto, de preferência numa subpasta com a data.</li>
+  </ul></div>
+</section>
+
+<footer>Feito para a gravação de 29/11/2026. Referências tiradas de reels públicos do nicho de cabanas e tiny houses.</footer>
+</div>
+
+<script>
+const IG = id => 'https://www.instagram.com/reel/'+id+'/';
+const IGP = id => 'https://www.instagram.com/p/'+id+'/';
+const PER = {
+  tarde:{nome:'Tarde',hora:'16h às 18h',c:'var(--tarde)',txt:'Luz ainda forte. Comece por dentro da casa e pela mata fechada, onde a luz é mais macia. Deixe o ofurô ligado.'},
+  entardecer:{nome:'Entardecer',hora:'18h às 19h45',c:'var(--entardecer)',txt:'Luz dourada e depois o céu azul. Primeiro monte o tripé do dia para a noite (E1) e não mexa mais nele.'},
+  noite:{nome:'Noite',hora:'a partir de 19h45',c:'var(--noite)',txt:'Tudo aceso: varal, fogueira, cinema, ofurô colorido e Buda. Celular sempre apoiado.'},
+  manha:{nome:'Manhã',hora:'outro dia, 6h30 às 9h',c:'var(--manha)',txt:'Fica para outra visita. Neblina, raios de sol na mata, café e vapor do ofurô.'}
+};
+const CENAS = [
+ // TARDE
+ {id:'T1',p:'tarde',t:'Placa de entrada',foto:'canva-08',onde:'Placa Bosque Shalom na entrada',como:'Câmera baixa, aproximando devagar da placa até ela encher a tela. Uma tomada parada também, com a mata se mexendo atrás.',dur:'10 s',v:['V6','V12']},
+ {id:'T2',p:'tarde',t:'Chegada a pé até a casa',foto:'airbnb-03',onde:'Trilha da entrada até a frente da tiny house',como:'Visão de quem chega: andar devagar, celular na altura do peito, a casa aparecendo entre as árvores. Fazer uma com mala de rodinha e uma só com a mão de alguém na frente.',dur:'20 s',v:['V6','V9']},
+ {id:'T3',p:'tarde',t:'Fachada da casa, plano aberto',foto:'airbnb-03',onde:'De frente para a casa, com as cadeiras e a fogueira na frente',como:'Tripé ou celular apoiado, sem mexer. Depois uma volta lenta de lado (andando de lado 3 passos).',dur:'15 s',v:['V3','V9','V13']},
+ {id:'T4',p:'tarde',t:'Cortina abrindo e a mata aparecendo',foto:'canva-11',onde:'Janela grande da sala ou do quarto',como:'Câmera de dentro, alguém abre a cortina de uma vez e a mata enche a tela. É gancho de começo de vídeo. Fazer 3 vezes.',dur:'8 s',v:['V6','V8']},
+ {id:'T5',p:'tarde',t:'Tour por dentro sem corte',foto:'canva-19',onde:'Porta, sala, cozinha, quarto e banheiro',como:'Uma caminhada só, bem lenta, da porta até o quarto, todas as luzes acesas. Depois detalhes separados: chaleira, cafeteira, espelho com luz, toalha dobrada, cama.',dur:'40 s',v:['V6']},
+ {id:'T6',p:'tarde',t:'Detalhes de conforto',foto:'canva-13',onde:'Cozinha e banheiro',como:'Closes de 5 s cada: água caindo na chaleira, mão ligando o espelho com luz, mão passando no lençol, café sendo passado.',dur:'5 s cada',v:['V6','V9']},
+ {id:'T7',p:'tarde',t:'Balanço na mata',foto:'airbnb-06',onde:'Balanço de madeira',como:'Pessoa balançando de costas, câmera baixa no chão. Depois de lado, com o balanço indo e vindo na frente da câmera. Câmera lenta.',dur:'10 s',v:['V4','V9']},
+ {id:'T8',p:'tarde',t:'Sanga e passarela',foto:'airbnb-05',onde:'Passarela de madeira ao lado da sanga',como:'Celular rente à água andando junto com a corrente. Depois pés descalços andando na passarela, de trás.',dur:'15 s',v:['V4','V9','V11']},
+ {id:'T9',p:'tarde',t:'Cachoeira e piscina natural',foto:'airbnb-11',onde:'Cachoeira da sanga',como:'Plano parado da queda d’água com câmera lenta. Pés entrando na água. Mão passando na água. Alguém de costas sentado na pedra.',dur:'15 s',v:['V6','V9','V10']},
+ {id:'T10',p:'tarde',t:'Buda na mata de dia',foto:'canva-02',onde:'Estátua do Buda',como:'Volta lenta em meia lua ao redor da estátua, com a luz entrando pelas folhas atrás.',dur:'10 s',v:['V9']},
+ {id:'T11',p:'tarde',t:'Mesa na mata com chimarrão',foto:'canva-03',onde:'Mesa e cadeiras no meio do bosque',como:'Mão servindo o chimarrão ou café, pessoa lendo um livro. Plano aberto e close.',dur:'10 s',v:['V4','V10']},
+ {id:'T12',p:'tarde',t:'A frase de quem duvida',foto:null,onde:'Qualquer canto da mata, de dia',como:'Pessoa olhando para a câmera, mão na boca rindo, como quem diz “é só mais uma tiny house”. Gravar 4 jeitos. Depois corta para a casa acesa à noite (N4).',dur:'4 s',v:['V3']},
+ {id:'T13',p:'tarde',t:'Natureza de perto',foto:'canva-09',onde:'Chão do bosque, folhas, pedras de ametista',como:'Closes: luz passando nas folhas, ametista na pedra, formiga, musgo, gotas. Servem de ponte entre cenas.',dur:'5 s cada',v:['V9']},
+ // ENTARDECER
+ {id:'E1',p:'entardecer',t:'Casa do dia para a noite (tripé)',foto:'airbnb-07',onde:'De frente para a casa, mostrando fogueira, cadeiras e cinema',como:'Tripé fixo das 18h30 até umas 20h, gravando em timelapse ou vídeo contínuo. Ninguém passa na frente. Não mexer no celular.',dur:'90 min',v:['V13','V1']},
+ {id:'E2',p:'entardecer',t:'As luzes acendendo',foto:'airbnb-01',onde:'Varal de luzes sobre a área da fogueira',como:'Câmera parada, céu ainda azul, alguém liga o varal. Fazer em dois ângulos (desligar e ligar de novo).',dur:'8 s',v:['V1','V9','V13']},
+ {id:'E3',p:'entardecer',t:'Vinho servido e brinde',foto:'airbnb-08',onde:'Mesa de fora ou tronco, com o sol atrás',como:'Close do vinho caindo na taça contra a luz, câmera lenta. Depois as duas taças batendo.',dur:'6 s',v:['V7','V11']},
+ {id:'E4',p:'entardecer',t:'Ofurô com vapor',foto:'airbnb-02',onde:'Ofurô',como:'Mão mexendo na água, vapor contra a luz, pétalas caindo. Uma tomada do casal entrando de roupão, de costas.',dur:'10 s',v:['V4','V9','V10']},
+ {id:'E5',p:'entardecer',t:'Silhueta no pôr do sol',foto:'airbnb-06',onde:'Balanço ou passarela',como:'Contra a luz do sol baixo: pessoa no balanço ou casal andando de mãos dadas. Expor para o céu (rosto fica escuro, é de propósito).',dur:'10 s',v:['V11']},
+ {id:'E6',p:'entardecer',t:'Acender a fogueira',foto:'airbnb-01',onde:'Fogueira',como:'Close do fósforo acendendo e a chama pegando na lenha. Depois a chama crescendo, câmera lenta.',dur:'8 s',v:['V2','V7','V10']},
+ {id:'E7',p:'entardecer',t:'Tábua de frios e marshmallow',foto:'airbnb-09',onde:'Perto da fogueira',como:'Mão pegando queijo, marshmallow assando no espeto e ficando dourado.',dur:'8 s',v:['V5','V11']},
+ {id:'E8',p:'entardecer',t:'Casa acesa no céu azul',foto:'airbnb-03',onde:'De longe, mostrando a casa inteira',como:'Logo depois do pôr do sol (19h15 a 19h45), com todas as luzes de dentro e de fora acesas. É a foto e o vídeo mais bonitos do dia.',dur:'15 s',v:['V1','V3','V12']},
+ // NOITE
+ {id:'N1',p:'noite',t:'Um plano só: fogo, casa e alguém chegando',foto:'airbnb-01',onde:'Fogueira com a casa e o varal atrás',como:'Celular parado 16 s, sem corte. Uma pessoa entra, mexe no fogo, senta com uma taça e olha o fogo. Fazer 3 vezes.',dur:'16 s',v:['V2']},
+ {id:'N2',p:'noite',t:'Cinema ao ar livre',foto:'airbnb-07',onde:'Telão com as cadeiras',como:'Projetor ligando (tela branca acendendo). Casal de costas nas cadeiras, manta e pipoca, filme passando. Plano aberto e close da pipoca.',dur:'12 s',v:['V4','V9','V10']},
+ {id:'N3',p:'noite',t:'Ofurô colorido',foto:'airbnb-02',onde:'Ofurô com cromoterapia',como:'Plano parado mostrando as cores trocando. Depois casal dentro, de costas, com taça na borda.',dur:'12 s',v:['V4','V7','V9']},
+ {id:'N4',p:'noite',t:'Casa acesa de longe',foto:'airbnb-07',onde:'Mesmo lugar da fachada (T3)',como:'Mesmo enquadramento da tarde, agora à noite. Serve para o corte de dia para noite e para a revelação do vídeo V3.',dur:'10 s',v:['V3','V13']},
+ {id:'N5',p:'noite',t:'Buda e passarela iluminados',foto:'airbnb-13',onde:'Estátua e passarela da sanga',como:'Celular apoiado, plano parado. Se der, alguém passa de lanterna ao fundo.',dur:'10 s',v:['V9']},
+ {id:'N6',p:'noite',t:'Brinde com o fogo atrás',foto:'airbnb-10',onde:'Fogueira',como:'Close das taças batendo com a chama desfocada atrás. Câmera lenta.',dur:'5 s',v:['V7']},
+ {id:'N7',p:'noite',t:'Caminho escuro até a casa acesa',foto:'airbnb-19',onde:'Trilha ou passarela até a casa',como:'Visão de quem anda, com lanterna, e no fim a casa aparece toda acesa. Gancho de revelação.',dur:'15 s',v:['V1','V9']},
+ {id:'N8',p:'noite',t:'Dentro da casa à noite',foto:'canva-16',onde:'Quarto e sala',como:'Luz quente, cama arrumada, espelho com luz, mata escura na janela. Caminhada lenta da porta até a cama.',dur:'12 s',v:['V6','V9']},
+ {id:'N9',p:'noite',t:'Céu estrelado',foto:null,onde:'Área aberta mais escura',como:'Só se o céu estiver limpo: celular no tripé, modo noite, apontado para cima entre as árvores.',dur:'foto + 10 s',v:['V9']},
+ // MANHÃ
+ {id:'M1',p:'manha',t:'Acordar e abrir a cortina',foto:'canva-15',onde:'Quarto',como:'Visão de quem acorda: pés no chão, cortina abrindo e a mata com neblina.',dur:'10 s',v:['V8']},
+ {id:'M2',p:'manha',t:'Café da manhã',foto:'canva-20',onde:'Mesa da cozinha ou mesa na mata',como:'Chaleira, café passando, caneca com vapor na mão olhando a mata.',dur:'10 s',v:['V8','V4']},
+ {id:'M3',p:'manha',t:'Raios de sol na neblina',foto:'airbnb-05',onde:'Mata e sanga',como:'Bem cedo, contra o sol: os raios atravessando a mata. Só funciona com neblina ou fumaça.',dur:'10 s',v:['V8','V9']},
+ {id:'M4',p:'manha',t:'Ofurô de manhã cedo',foto:'airbnb-02',onde:'Ofurô',como:'Vapor subindo no ar frio, caneca de café na borda.',dur:'8 s',v:['V8','V4']},
+];
+const VIDEOS = [
+ {id:'V1',t:'Ninguém acredita que isso fica no RS',g:'Ninguém acredita que isso existe no norte do RS',passos:[['N7','caminho escuro e a casa aparecendo'],['E2','as luzes acendendo'],['E8','casa inteira no céu azul'],['E1','corte do dia para a noite']],txt:'Sem narração. Música lenta que cresce. Nome Bosque Shalom só no último quadro.',ref:'C5qnk5XL_ZG',rp:'atalaiadapinguela',rv:'5,4 mi',rn:'Só imagem rara e nenhuma explicação. O deles é de drone; se não tiver drone, a caminhada e o dia para noite fazem o mesmo papel.'},
+ {id:'V2',t:'Uma tiny house, um fogo aceso e zero pressa',g:'Uma tiny house, um fogo aceso e zero pressa.',passos:[['N1','um plano só de 16 s, sem corte']],txt:'Texto curto no meio da tela durante o vídeo inteiro. O mais fácil de fazer hoje.',ref:'DWo-rIpChRm',rp:'cabanaalameda',rv:'497 mil',rn:'Um plano fixo, uma pessoa, uma frase. Funciona porque a pessoa se imagina ali.'},
+ {id:'V3',t:'“É só mais uma tiny house no RS”',g:'“É só mais uma tiny house no RS” › O Bosque Shalom:',passos:[['T12','pessoa rindo, mão na boca'],['N4','corte seco para a casa acesa à noite'],['N2','cinema ligado'],['N3','ofurô colorido']],txt:'Gancho de contraste: a frase de quem duvida e a resposta é a imagem.',ref:'DCcGYCquyKd',rp:'suegrigolo',rv:'693 mil',rn:'13 segundos, corte seco na revelação.'},
+ {id:'V4',t:'Minha agenda dos sonhos',g:'minha agenda dos sonhos:',passos:[['T11','16h chimarrão na mata'],['T7','17h balanço'],['E4','19h ofurô'],['N2','21h cinema ao ar livre']],txt:'O horário aparece grande em cada cena. Bate certinho com o que vocês vão gravar hoje.',ref:'DaLGCH7JPzt',rp:'verumcabanas',rv:'1,6 mil (formato forte, conta pequena)',rn:'7 segundos, 4 cenas, 4 horários. Fácil de repetir com outras horas.'},
+ {id:'V5',t:'Amiga, pelo whats tá ruim de conversar',g:'Amiga, pelo whats tá ruim de conversar... bora pro Bosque fofocar em paz?',passos:[['E7','duas amigas assando marshmallow'],['N1','fogo e casa ao fundo']],txt:'Texto em forma de mensagem de WhatsApp na tela. Gravar com duas pessoas conversando e rindo, sem som.',ref:'DZa9lTmgWa5',rp:'suegrigolo',rv:'170 mil',rn:'Vira um vídeo que as pessoas mandam para a amiga.'},
+ {id:'V6',t:'Encontramos uma tiny house escondida no RS',g:'Encontramos uma tiny house escondida no norte do RS',passos:[['T1','placa'],['T2','chegada'],['T4','cortina abrindo'],['T5','tour por dentro'],['T9','cachoeira'],['N8','casa à noite']],txt:'Narração com legenda palavra por palavra. Termina com “manda para quem vai te levar”.',ref:'DKGJWDJvVEH',rp:'cabana.28',rv:'10 mil',rn:'Tour narrado de 50 s. Também: amantesdeestrada, 47 mil, com cachoeira privativa.'},
+ {id:'V7',t:'Melhor do que qualquer balada',g:'Aos olhos certos, isso aqui é melhor do que qualquer balada.',passos:[['E6','fogo pegando'],['N6','brinde com o fogo atrás'],['N3','ofurô à noite']],txt:'Texto fixo o vídeo todo. 10 a 13 segundos.',ref:'DYp9p4_pF-T',rp:'verumcabanas',rv:'3,8 mil',rn:'Frase que provoca quem está em casa no sábado à noite.'},
+ {id:'V8',t:'50% do tempo sonhando com manhãs assim',g:'50% do tempo sonhando com manhãs assim, 50% trabalhando para viver manhãs assim',passos:[['M1','acordar e cortina'],['M2','café'],['M4','ofurô de manhã'],['T4','se não der manhã, usar a cortina de hoje']],txt:'Fica para a visita da manhã.',ref:'DgILZuZzsqt',rp:'suegrigolo',rv:'2,4 mil',rn:'POV calmo de manhã. Bom para o feed, menos para viralizar.'},
+ {id:'V9',t:'ISSO É o Bosque Shalom',g:'ISSO É',passos:[['T2','chegada'],['T13','detalhes da mata'],['E2','luzes'],['E6','fogo'],['N3','ofurô'],['N5','Buda iluminado']],txt:'Montagem de 20 s com cortes no ritmo da música, cor quente. Usa as sobras de todas as cenas.',ref:'DUd9cBPEeA6',rp:'tessarorifugiodelbosco',rv:'1,2 mil',rn:'Estética de feed. Bom para o perfil ficar bonito.'},
+ {id:'V10',t:'Farmar aura versão adulto',g:'“Farmar aura” versão adulto: se isolar no meio do mato com todo o conforto possível',passos:[['T11','chimarrão'],['E6','fogueira'],['T9','cachoeira'],['N2','cinema']],txt:'Meme do momento adaptado. Texto no topo o tempo todo.',ref:'DdAQBhbOkOd',rp:'embarquenanossaviagem',rv:'9 mil',rn:'Trend de humor, público mais jovem.'},
+ {id:'V11',t:'Que nunca nos falte um fim de tarde',g:'Que nunca nos falte tempo para contemplar um fim de tarde.',passos:[['E5','silhueta no pôr do sol'],['E3','vinho sendo servido'],['E7','queijos na fogueira'],['T8','sanga']],txt:'Frase única, música calma.',ref:'Ddt65kUKaU7',rp:'cabanaalameda',rv:'4,6 mil',rn:'Usa só a luz dourada de hoje.'},
+ {id:'V12',t:'Se o caminho for bonito...',g:'Se o caminho for bonito, a companhia for boa e o destino for no meio da natureza, nem precisa explicar.',passos:[['—','dentro do carro chegando pela Rota Águas e Pedras (gravar na volta ou na próxima vinda)'],['T1','placa'],['E8','casa acesa']],txt:'Precisa de uma cena do carro na estrada. Gravar pela janela do carona.',ref:'DeKqF6aJucU',rp:'verumcabanas',rv:'17 mil',rn:'Melhor resultado do perfil deles.'},
+ {id:'V13',t:'Dia e noite da mesma casa',g:'De dia ela é assim... (corte) ...e de noite',passos:[['T3','fachada de dia'],['E1','dia virando noite'],['N4','mesma vista à noite']],txt:'Mesmo enquadramento nos dois horários. Por isso T3, E1 e N4 são do mesmo lugar.',ref:'DCxeHx8uI-g',rp:'cabana.28',rv:'sem número público',rn:'O deles é de drone; com o tripé dá o mesmo efeito.'},
+];
+const CARS = [
+ {t:'A tiny house escondida no norte do RS',ref:'DfwwvZJn5oI',rp:'amantesdeestrada',rv:'2 mil curtidas',sl:[['airbnb-07','capa: foto da noite + gancho + seta'],['airbnb-03','a casa'],['airbnb-02','ofurô'],['airbnb-01','cinema'],['airbnb-11','cachoeira'],['airbnb-06','balanço'],['canva-16','quarto'],['canva-08','como reservar']],p:'O estilo que o Daniel gosta: foto com desfoque atrás do texto, letras grandes e setas apontando para as coisas.',f:'Fotos: E8, N2, N3, T7, T9, quarto.'},
+ {t:'Foto que continua no próximo slide',ref:null,sl:[['airbnb-01','metade esquerda'],['airbnb-01','metade direita'],['airbnb-03','metade esquerda'],['airbnb-03','metade direita']],p:'Ideia do Daniel: uma foto horizontal bem larga cortada em quadrados, que vai se completando ao arrastar.',f:'Fotos: tirar na horizontal bem aberta em E8, N2 e N1, com espaço dos lados.'},
+ {t:'Tudo que tem na Tiny House',ref:'DCwjIKQpTbg',rp:'atalaiadapinguela',rv:'6,3 mil curtidas (o maior do nicho)',sl:[['airbnb-02','capa'],['airbnb-02','ofurô com cromoterapia ✓'],['airbnb-07','cinema ao ar livre ✓'],['airbnb-01','fogueira ✓'],['airbnb-05','sanga e cachoeira ✓'],['canva-10','cozinha ✓']],p:'Lista com check, um item por foto, benefícios na legenda.',f:'Fotos: uma limpa de cada item.'},
+ {t:'E se chover?',ref:'DWua2RyEadH',rp:'cabana.28',rv:'287 curtidas, 12 comentários',sl:[['canva-11','capa: “e se chover?”'],['canva-16','cama com a mata na janela'],['airbnb-02','ofurô coberto'],['canva-18','TV e sofá'],['canva-20','mesa para jantar']],p:'Responde a dúvida que trava a reserva. Gera comentário e compartilhamento.',f:'Fotos: dentro da casa com a mata na janela, ofurô, sofá.'},
+ {t:'Seu dia no Bosque',ref:'DaLGCH7JPzt',rp:'verumcabanas',rv:'formato da agenda',sl:[['canva-03','16h'],['airbnb-06','17h'],['airbnb-02','19h'],['airbnb-07','21h']],p:'Versão em foto do vídeo V4, com o horário grande em cada slide.',f:'Fotos: T11, T7, E4, N2.'},
+ {t:'Guia da Rota Águas e Pedras',ref:'DfwwvZJn5oI',rp:'amantesdeestrada',rv:'“guia completo” é o formato que mais salva',sl:[['airbnb-03','capa'],['canva-05','mina de ametista'],['canva-06','pedras'],['canva-04','catedral de Frederico'],['canva-07','Park Belvedere'],['airbnb-07','onde ficar']],p:'Guia do que fazer na região, terminando no Bosque. Serve para quem ainda não conhece a rota.',f:'Usa as fotos da região que já estão no Canva.'},
+ {t:'Colagem foto sobre foto',ref:null,sl:[['airbnb-10','taças por cima da casa'],['airbnb-13','Buda sobre a mata'],['airbnb-08','vinho sobre o fogo']],p:'Ideia do Daniel: detalhe recortado por cima de uma foto aberta, como álbum.',f:'Fotos: detalhes (taça, mão, pétala, caneca) com fundo limpo.'},
+ {t:'Mesma vista, de dia e de noite',ref:null,sl:[['airbnb-03','dia'],['airbnb-07','noite']],p:'Dois slides com o mesmo enquadramento. Quem arrasta vê a casa acender.',f:'Fotos: T3 e N4 do mesmo lugar, tripé no mesmo ponto.'},
+];
+const LS='bosque-roteiro-feitas';
+let feitas={};try{feitas=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
+const salvar=()=>{try{localStorage.setItem(LS,JSON.stringify(feitas))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const check='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>';
+function cenaHTML(c){
+  const P=PER[c.p];
+  const img=c.foto?`<img src="fotos/${c.foto}.jpg" alt="${esc(c.onde)}" loading="lazy">`:`<div class="sem">sem foto: lugar livre</div>`;
+  return `<article class="cena${feitas[c.id]?' feita':''}" style="--c:${P.c}" id="c-${c.id}">${img}<div>
+    <div class="topo"><h3><span class="id">${c.id}</span>${esc(c.t)}</h3><button class="check" data-id="${c.id}" aria-label="Marcar ${c.id} como gravada" aria-pressed="${!!feitas[c.id]}">${check}</button></div>
+    <dl><dt>Onde</dt><dd>${esc(c.onde)}</dd><dt>Como</dt><dd>${esc(c.como)}</dd><dt>Tempo</dt><dd>${esc(c.dur)}</dd></dl>
+    <div class="tags">${c.v.map(v=>`<span class="tag v">${v} · ${esc((VIDEOS.find(x=>x.id===v)||{}).t||'')}</span>`).join('')}</div></div></article>`;
+}
+function periodoHTML(k,lista){
+  const P=PER[k];
+  return `<h2 style="--c:${P.c}">${P.nome}<span class="hora">${P.hora}</span></h2><div class="periodo" style="--c:${P.c}"><p>${P.txt}</p>${lista.map(cenaHTML).join('')}</div>`;
+}
+function render(){
+  const hoje=CENAS.filter(c=>c.p!=='manha');
+  document.getElementById('lista').innerHTML=['tarde','entardecer','noite'].map(k=>periodoHTML(k,hoje.filter(c=>c.p===k))).join('');
+  document.getElementById('listaManha').innerHTML=periodoHTML('manha',CENAS.filter(c=>c.p==='manha'));
+  const n=hoje.filter(c=>feitas[c.id]).length;
+  document.getElementById('progtxt').textContent=`${n} de ${hoje.length} cenas de hoje gravadas`;
+  document.getElementById('progbar').style.width=(100*n/hoje.length)+'%';
+}
+document.getElementById('listaVideos').innerHTML=VIDEOS.map(v=>`<article class="video"><div>
+  <div class="eyebrow">${v.id}</div><h3>${esc(v.t)}</h3>
+  <div class="gancho">${esc(v.g)}</div>
+  <ol>${v.passos.map(([id,d])=>`<li><b>${id}</b> ${esc(d)}</li>`).join('')}</ol>
+  <p class="meta" style="margin-top:8px">${esc(v.txt)}</p></div>
+  <div class="ref"><video src="../referencias/reels/${v.ref}.mp4" controls playsinline preload="metadata" muted></video>
+  <small><b>Referência:</b> @${esc(v.rp)}, ${esc(v.rv)} views. ${esc(v.rn)} <a href="${IG(v.ref)}" target="_blank" rel="noopener">Abrir no Instagram</a></small></div></article>`).join('');
+document.getElementById('listaCar').innerHTML=CARS.map(c=>`<article class="car"><h3>${esc(c.t)}</h3>
+  <div class="slides">${c.sl.map(([f,t],i)=>`<div class="slide${i?'':' capa'}"><img src="fotos/${f}.jpg" alt="" loading="lazy"><span>${esc(t)}</span></div>`).join('')}</div>
+  <p>${esc(c.p)}</p><p class="fazer">${esc(c.f)}</p>
+  ${c.ref?`<p class="meta">Referência: @${esc(c.rp)}, ${esc(c.rv)}. <a href="${IGP(c.ref)}" target="_blank" rel="noopener" style="color:var(--bark)">Abrir no Instagram</a></p>`:'<p class="meta">Ideia nova, sem referência direta.</p>'}</article>`).join('');
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.check');
+  if(b){const id=b.dataset.id;feitas[id]=!feitas[id];if(!feitas[id])delete feitas[id];salvar();render();return}
+  const a=e.target.closest('nav button');
+  if(a){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===a));
+    ['cenas','videos','carrosseis','manha','antes'].forEach(s=>document.getElementById(s).hidden=s!==a.dataset.aba);
+    window.scrollTo({top:0});}
+});
+render();
+</script>
