@@ -76,6 +76,19 @@ h2 .hora{font-family:var(--body);font-size:13px;font-weight:600;color:var(--c);l
 .slide.capa{border-color:var(--bark)}
 .car p{font-size:13.5px;margin:6px 0}
 .car .fazer{font-size:13px;color:var(--muted)}
+.ordem{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0 22px}
+.ordem div{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.ordem b{display:block;color:var(--c);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.receita{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px;display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:18px}
+.receita.feita{opacity:.55}
+.receita h3{font-family:var(--display);font-weight:400;font-size:23px;margin:2px 0 4px;line-height:1.15;text-wrap:balance}
+.receita .info{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.passo{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 10px;border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.passo .s{font-weight:600;color:var(--moss);font-variant-numeric:tabular-nums;line-height:1.3}
+.passo .s small{display:block;color:var(--muted);font-weight:400;font-size:11.5px}
+.passo .tela{display:block;font-family:var(--display);font-style:italic;color:var(--bark);margin-top:2px}
+.receita .dica{font-size:13px;color:var(--muted);margin:8px 0 0}
+@media (max-width:640px){.receita{grid-template-columns:minmax(0,1fr)}.receita .ref{flex-direction:row}.receita .ref video{width:130px;flex:none}}
 footer{margin-top:40px;color:var(--muted);font-size:12.5px}
 [hidden]{display:none!important}
 @media (max-width:640px){
@@ -96,14 +109,26 @@ footer{margin-top:40px;color:var(--muted);font-size:12.5px}
 </header>
 
 <nav id="abas">
-  <button data-aba="cenas" aria-pressed="true">Cenas de hoje</button>
+  <button data-aba="agora" aria-pressed="true">Fazer agora</button>
+  <button data-aba="cenas" aria-pressed="false">Cenas de hoje</button>
   <button data-aba="videos" aria-pressed="false">Vídeos (roteiros)</button>
   <button data-aba="carrosseis" aria-pressed="false">Carrosséis</button>
   <button data-aba="manha" aria-pressed="false">Manhã (outro dia)</button>
   <button data-aba="antes" aria-pressed="false">Antes de gravar</button>
 </nav>
 
-<section id="cenas">
+<section id="agora">
+  <p class="lead" style="margin-top:14px">Só vídeos que dá para fazer hoje, sem drone e sem ninguém falando ou fazendo cena para a câmera. Aparecem só mãos, pessoas de costas ou mexendo no fogo. Cada vídeo tem as cenas na ordem, quantos segundos cada uma e o texto que vai na tela. Grave cada cena com uns 10 segundos a mais; o corte acontece na edição.</p>
+  <div class="ordem">
+    <div style="--c:var(--tarde)"><b>16h às 18h</b>Cenas de dia: chimarrão (A2, A6), cachoeira (A6, A7), fachada de dia com tripé marcado no chão (A4), trilha, placa e folhas (A7).</div>
+    <div style="--c:var(--entardecer)"><b>18h às 19h15</b>Fim de tarde (A5), balanço contra o sol (A2). Às 18h30 o tripé do dia para a noite fica parado (A4).</div>
+    <div style="--c:var(--noite)"><b>19h15 às 19h45</b>Céu azul: varal acendendo e casa toda acesa (A3, A4). É a hora mais importante.</div>
+    <div style="--c:var(--noite)"><b>Depois das 19h45</b>Fogo (A1, A8), brinde e ofurô (A8, A2), cinema (A2, A6), sobras para a montagem (A7).</div>
+  </div>
+  <div id="listaAgora"></div>
+</section>
+
+<section id="cenas" hidden>
   <div class="prog"><span id="progtxt">0 de 0 cenas</span><div class="bar"><i id="progbar"></i></div></div>
   <div id="lista"></div>
 </section>
@@ -177,7 +202,6 @@ const CENAS = [
  {id:'T9',p:'tarde',t:'Cachoeira e piscina natural',foto:'airbnb-11',onde:'Cachoeira da sanga',como:'Plano parado da queda d’água com câmera lenta. Pés entrando na água. Mão passando na água. Alguém de costas sentado na pedra.',dur:'15 s',v:['V6','V9','V10']},
  {id:'T10',p:'tarde',t:'Buda na mata de dia',foto:'canva-02',onde:'Estátua do Buda',como:'Volta lenta em meia lua ao redor da estátua, com a luz entrando pelas folhas atrás.',dur:'10 s',v:['V9']},
  {id:'T11',p:'tarde',t:'Mesa na mata com chimarrão',foto:'canva-03',onde:'Mesa e cadeiras no meio do bosque',como:'Mão servindo o chimarrão ou café, pessoa lendo um livro. Plano aberto e close.',dur:'10 s',v:['V4','V10']},
- {id:'T12',p:'tarde',t:'A frase de quem duvida',foto:null,onde:'Qualquer canto da mata, de dia',como:'Pessoa olhando para a câmera, mão na boca rindo, como quem diz “é só mais uma tiny house”. Gravar 4 jeitos. Depois corta para a casa acesa à noite (N4).',dur:'4 s',v:['V3']},
  {id:'T13',p:'tarde',t:'Natureza de perto',foto:'canva-09',onde:'Chão do bosque, folhas, pedras de ametista',como:'Closes: luz passando nas folhas, ametista na pedra, formiga, musgo, gotas. Servem de ponte entre cenas.',dur:'5 s cada',v:['V9']},
  // ENTARDECER
  {id:'E1',p:'entardecer',t:'Casa do dia para a noite (tripé)',foto:'airbnb-07',onde:'De frente para a casa, mostrando fogueira, cadeiras e cinema',como:'Tripé fixo das 18h30 até umas 20h, gravando em timelapse ou vídeo contínuo. Ninguém passa na frente. Não mexer no celular.',dur:'90 min',v:['V13','V1']},
@@ -207,9 +231,7 @@ const CENAS = [
 const VIDEOS = [
  {id:'V1',t:'Ninguém acredita que isso fica no RS',g:'Ninguém acredita que isso existe no norte do RS',passos:[['N7','caminho escuro e a casa aparecendo'],['E2','as luzes acendendo'],['E8','casa inteira no céu azul'],['E1','corte do dia para a noite']],txt:'Sem narração. Música lenta que cresce. Nome Bosque Shalom só no último quadro.',ref:'C5qnk5XL_ZG',rp:'atalaiadapinguela',rv:'5,4 mi',rn:'Só imagem rara e nenhuma explicação. O deles é de drone; se não tiver drone, a caminhada e o dia para noite fazem o mesmo papel.'},
  {id:'V2',t:'Uma tiny house, um fogo aceso e zero pressa',g:'Uma tiny house, um fogo aceso e zero pressa.',passos:[['N1','um plano só de 16 s, sem corte']],txt:'Texto curto no meio da tela durante o vídeo inteiro. O mais fácil de fazer hoje.',ref:'DWo-rIpChRm',rp:'cabanaalameda',rv:'497 mil',rn:'Um plano fixo, uma pessoa, uma frase. Funciona porque a pessoa se imagina ali.'},
- {id:'V3',t:'“É só mais uma tiny house no RS”',g:'“É só mais uma tiny house no RS” › O Bosque Shalom:',passos:[['T12','pessoa rindo, mão na boca'],['N4','corte seco para a casa acesa à noite'],['N2','cinema ligado'],['N3','ofurô colorido']],txt:'Gancho de contraste: a frase de quem duvida e a resposta é a imagem.',ref:'DCcGYCquyKd',rp:'suegrigolo',rv:'693 mil',rn:'13 segundos, corte seco na revelação.'},
  {id:'V4',t:'Minha agenda dos sonhos',g:'minha agenda dos sonhos:',passos:[['T11','16h chimarrão na mata'],['T7','17h balanço'],['E4','19h ofurô'],['N2','21h cinema ao ar livre']],txt:'O horário aparece grande em cada cena. Bate certinho com o que vocês vão gravar hoje.',ref:'DaLGCH7JPzt',rp:'verumcabanas',rv:'1,6 mil (formato forte, conta pequena)',rn:'7 segundos, 4 cenas, 4 horários. Fácil de repetir com outras horas.'},
- {id:'V5',t:'Amiga, pelo whats tá ruim de conversar',g:'Amiga, pelo whats tá ruim de conversar... bora pro Bosque fofocar em paz?',passos:[['E7','duas amigas assando marshmallow'],['N1','fogo e casa ao fundo']],txt:'Texto em forma de mensagem de WhatsApp na tela. Gravar com duas pessoas conversando e rindo, sem som.',ref:'DZa9lTmgWa5',rp:'suegrigolo',rv:'170 mil',rn:'Vira um vídeo que as pessoas mandam para a amiga.'},
  {id:'V6',t:'Encontramos uma tiny house escondida no RS',g:'Encontramos uma tiny house escondida no norte do RS',passos:[['T1','placa'],['T2','chegada'],['T4','cortina abrindo'],['T5','tour por dentro'],['T9','cachoeira'],['N8','casa à noite']],txt:'Narração com legenda palavra por palavra. Termina com “manda para quem vai te levar”.',ref:'DKGJWDJvVEH',rp:'cabana.28',rv:'10 mil',rn:'Tour narrado de 50 s. Também: amantesdeestrada, 47 mil, com cachoeira privativa.'},
  {id:'V7',t:'Melhor do que qualquer balada',g:'Aos olhos certos, isso aqui é melhor do que qualquer balada.',passos:[['E6','fogo pegando'],['N6','brinde com o fogo atrás'],['N3','ofurô à noite']],txt:'Texto fixo o vídeo todo. 10 a 13 segundos.',ref:'DYp9p4_pF-T',rp:'verumcabanas',rv:'3,8 mil',rn:'Frase que provoca quem está em casa no sábado à noite.'},
  {id:'V8',t:'50% do tempo sonhando com manhãs assim',g:'50% do tempo sonhando com manhãs assim, 50% trabalhando para viver manhãs assim',passos:[['M1','acordar e cortina'],['M2','café'],['M4','ofurô de manhã'],['T4','se não der manhã, usar a cortina de hoje']],txt:'Fica para a visita da manhã.',ref:'DgILZuZzsqt',rp:'suegrigolo',rv:'2,4 mil',rn:'POV calmo de manhã. Bom para o feed, menos para viralizar.'},
@@ -229,6 +251,36 @@ const CARS = [
  {t:'Colagem foto sobre foto',ref:null,sl:[['airbnb-10','taças por cima da casa'],['airbnb-13','Buda sobre a mata'],['airbnb-08','vinho sobre o fogo']],p:'Ideia do Daniel: detalhe recortado por cima de uma foto aberta, como álbum.',f:'Fotos: detalhes (taça, mão, pétala, caneca) com fundo limpo.'},
  {t:'Mesma vista, de dia e de noite',ref:null,sl:[['airbnb-03','dia'],['airbnb-07','noite']],p:'Dois slides com o mesmo enquadramento. Quem arrasta vê a casa acender.',f:'Fotos: T3 e N4 do mesmo lugar, tripé no mesmo ponto.'},
 ];
+// Fazer agora: [segundos, o que gravar, texto na tela]
+const AGORA = [
+ {id:'A1',t:'Uma tiny house, um fogo aceso e zero pressa',quando:'noite, depois das 19h45',total:16,ref:'DWo-rIpChRm',rv:'497 mil views',
+  cenas:[[16,'Um plano só, celular no tripé, sem mexer. Fogueira acesa na frente, casa e varal de luzes acesos atrás. Aos 4 s uma mão entra e põe um pedaço de lenha. Aos 10 s uma taça é apoiada no tronco perto do fogo. Ninguém aparece de rosto.','Uma tiny house, um fogo aceso e zero pressa.']],
+  dica:'Gravar 3 vezes de 30 s. Som do fogo estalando, sem música alta.'},
+ {id:'A2',t:'Minha agenda dos sonhos',quando:'a tarde inteira, uma cena por horário',total:8,ref:'DaLGCH7JPzt',rv:'formato de agenda',
+  cenas:[[2,'Mesa na mata: mão pegando a cuia de chimarrão, mata atrás.','16h: chimarrão no meio do mato'],[2,'Balanço vazio indo e vindo contra o sol, câmera baixa no chão.','18h: pôr do sol no balanço'],[2,'Ofurô com vapor, taça de vinho na borda, mão mexendo na água.','19h: ofurô quentinho'],[2,'Cinema ao ar livre: cadeiras de costas com manta e pipoca, filme passando no telão.','21h: filme debaixo das árvores']],
+  dica:'Título fixo no topo: “minha agenda dos sonhos:”. O horário aparece grande em cada cena.'},
+ {id:'A3',t:'Ninguém acredita que isso existe no norte do RS',quando:'19h15 às 19h45 (céu azul) e noite',total:15,ref:'C5qnk5XL_ZG',rv:'5,4 mi views',
+  cenas:[[4,'Visão de quem anda pela trilha escura com lanterna; no fim a casa aparece acesa entre as árvores.','Ninguém acredita que isso existe no norte do RS'],[3,'Varal de luzes acendendo, câmera parada, céu ainda azul.',''],[4,'Casa inteira acesa de longe, céu azul atrás.',''],[4,'Ofurô colorido ou cinema ligado, plano parado.','Bosque Shalom · Frederico Westphalen']],
+  dica:'Versão sem drone. A caminhada tem que ser bem lenta e firme.'},
+ {id:'A4',t:'De dia ela é assim... e de noite',quando:'tripé às 16h e de novo às 19h30',total:10,ref:'DCxeHx8uI-g',rv:'formato dia e noite',
+  cenas:[[4,'Fachada da casa de dia, com cadeiras e fogueira na frente. Tripé fixo.','de dia ela é assim...'],[1,'Corte seco ou passada de mão na frente da lente.',''],[5,'Mesmo enquadramento, à noite, tudo aceso: casa, varal, fogo.','...e de noite']],
+  dica:'Marque no chão com uma pedra onde ficou o tripé para voltar no mesmo lugar. Se der, deixe gravando das 18h30 às 20h e acelere (timelapse).'},
+ {id:'A5',t:'Que nunca nos falte um fim de tarde',quando:'18h às 19h15',total:12,ref:'Ddt65kUKaU7',rv:'4,6 mil views',
+  cenas:[[3,'Sol baixo entre as árvores, contraluz, câmera andando devagar de lado.','Que nunca nos falte tempo'],[3,'Vinho caindo na taça contra o sol, câmera lenta.','para contemplar'],[3,'Água da sanga brilhando dourada, celular rente à água.','um fim de tarde.'],[3,'Pessoa de costas sentada na passarela ou no balanço, silhueta contra o sol.','']],
+  dica:'Expor para o céu (tocar no sol na tela). Rosto escuro é de propósito.'},
+ {id:'A6',t:'“Farmar aura” versão adulto',quando:'tarde e noite',total:12,ref:'DdAQBhbOkOd',rv:'9 mil views',
+  cenas:[[3,'Cachoeira em câmera lenta, plano parado.','“Farmar aura” versão adulto:'],[3,'Mão servindo o chimarrão na mesa da mata.','se isolar no meio do mato'],[3,'Fogueira pegando ou lenha no fogão a lenha.','com todo o conforto'],[3,'Cinema ao ar livre ligado, cadeiras com manta.','possível']],
+  dica:'Texto no topo o tempo todo, música em alta do momento.'},
+ {id:'A7',t:'ISSO É (montagem)',quando:'sobras do dia todo',total:20,ref:'DUd9cBPEeA6',rv:'estética de feed',
+  cenas:[[2,'Placa do Bosque Shalom.','ISSO É'],[2,'Trilha de chegada, câmera andando.',''],[2,'Luz passando nas folhas.',''],[2,'Sanga com a passarela.',''],[2,'Cachoeira em câmera lenta.',''],[2,'Buda na mata.',''],[2,'Fósforo acendendo a lenha.',''],[2,'Varal de luzes aceso.',''],[2,'Ofurô colorido.',''],[2,'Casa toda acesa.','Bosque Shalom']],
+  dica:'Corte no ritmo da batida da música. Tudo quente na cor.'},
+ {id:'A8',t:'Melhor do que qualquer balada',quando:'noite',total:12,ref:'DYp9p4_pF-T',rv:'3,8 mil views',
+  cenas:[[3,'Close do fósforo acendendo a lenha (fogueira, lareira ou fogão a lenha).','Aos olhos certos, isso aqui'],[3,'Chama crescendo, câmera lenta.','é melhor do que'],[3,'Duas taças brindando com o fogo desfocado atrás, só as mãos.','qualquer balada.'],[3,'Ofurô colorido com vapor, taça na borda.','']],
+  dica:'Texto fixo, 10 a 13 s no total.'},
+ {id:'A9',t:'Café no fogão a lenha',quando:'qualquer hora, melhor no fim da tarde',total:12,ref:'DgILZuZzsqt',rv:'POV calmo',
+  cenas:[[3,'Mão colocando lenha no fogão a lenha ou na lareira, close.','Tem lugar que pede'],[3,'Chaleira chiando, vapor subindo.','calma,'],[3,'Café sendo passado ou cuia sendo enchida.','fogo baixo'],[3,'Caneca fumegando na janela, com a mata atrás.','e nada para fazer.']],
+  dica:'Se não tiver fogão a lenha, fazer igual na fogueira de fora.'},
+];
 const LS='bosque-roteiro-feitas';
 let feitas={};try{feitas=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
 const salvar=()=>{try{localStorage.setItem(LS,JSON.stringify(feitas))}catch(e){}};
@@ -240,13 +292,24 @@ function cenaHTML(c){
   return `<article class="cena${feitas[c.id]?' feita':''}" style="--c:${P.c}" id="c-${c.id}">${img}<div>
     <div class="topo"><h3><span class="id">${c.id}</span>${esc(c.t)}</h3><button class="check" data-id="${c.id}" aria-label="Marcar ${c.id} como gravada" aria-pressed="${!!feitas[c.id]}">${check}</button></div>
     <dl><dt>Onde</dt><dd>${esc(c.onde)}</dd><dt>Como</dt><dd>${esc(c.como)}</dd><dt>Tempo</dt><dd>${esc(c.dur)}</dd></dl>
-    <div class="tags">${c.v.map(v=>`<span class="tag v">${v} · ${esc((VIDEOS.find(x=>x.id===v)||{}).t||'')}</span>`).join('')}</div></div></article>`;
+    <div class="tags">${c.v.filter(v=>VIDEOS.some(x=>x.id===v)).map(v=>`<span class="tag v">${v} · ${esc((VIDEOS.find(x=>x.id===v)||{}).t||'')}</span>`).join('')}</div></div></article>`;
 }
 function periodoHTML(k,lista){
   const P=PER[k];
   return `<h2 style="--c:${P.c}">${P.nome}<span class="hora">${P.hora}</span></h2><div class="periodo" style="--c:${P.c}"><p>${P.txt}</p>${lista.map(cenaHTML).join('')}</div>`;
 }
+function agoraHTML(a){
+  let t=0;
+  const passos=a.cenas.map(([s,o,tx])=>{const ini=t;t+=s;return `<div class="passo"><div class="s">${s} s<small>${ini}–${t} s</small></div><div>${esc(o)}${tx?`<span class="tela">Na tela: “${esc(tx)}”</span>`:''}</div></div>`}).join('');
+  return `<article class="receita${feitas[a.id]?' feita':''}"><div>
+    <div class="topo"><div class="eyebrow">${a.id} · ${a.total} s · ${a.cenas.length} cena${a.cenas.length>1?'s':''}</div><button class="check" data-id="${a.id}" aria-label="Marcar ${a.id} como gravado" aria-pressed="${!!feitas[a.id]}">${check}</button></div>
+    <h3>${esc(a.t)}</h3><div class="info"><span class="tag">Quando: ${esc(a.quando)}</span></div>
+    ${passos}<p class="dica">${esc(a.dica)}</p></div>
+    <div class="ref"><video src="../referencias/reels/${a.ref}.mp4" controls playsinline preload="metadata" muted></video>
+    <small><b>Referência:</b> ${esc(a.rv)}. <a href="${IG(a.ref)}" target="_blank" rel="noopener">Abrir no Instagram</a></small></div></article>`;
+}
 function render(){
+  document.getElementById('listaAgora').innerHTML=AGORA.map(agoraHTML).join('');
   const hoje=CENAS.filter(c=>c.p!=='manha');
   document.getElementById('lista').innerHTML=['tarde','entardecer','noite'].map(k=>periodoHTML(k,hoje.filter(c=>c.p===k))).join('');
   document.getElementById('listaManha').innerHTML=periodoHTML('manha',CENAS.filter(c=>c.p==='manha'));
@@ -270,7 +333,7 @@ document.addEventListener('click',e=>{
   if(b){const id=b.dataset.id;feitas[id]=!feitas[id];if(!feitas[id])delete feitas[id];salvar();render();return}
   const a=e.target.closest('nav button');
   if(a){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===a));
-    ['cenas','videos','carrosseis','manha','antes'].forEach(s=>document.getElementById(s).hidden=s!==a.dataset.aba);
+    ['agora','cenas','videos','carrosseis','manha','antes'].forEach(s=>document.getElementById(s).hidden=s!==a.dataset.aba);
     window.scrollTo({top:0});}
 });
 render();
